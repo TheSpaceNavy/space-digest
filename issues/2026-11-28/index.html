@@ -132,10 +132,104 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Saturday 28 November 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="if ai can do the math, what do the mathematicians do?"
+         data-released="2026-11-28" data-done="2026-11-28T16:39">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261128-if-ai-can-do-the-math-what-do-the-mathematicians-do/">If AI Can Do the Math, What Do the Mathematicians Do?</a></h2>
+  <p class="meta">The a16z Show · 28 November 2026 · 1h 32m<span class="done"> · written up 28 November at 16:39</span></p>
+  <p class="hook">AI may solve mathematics faster than humans can understand it—and that could create more mathematicians, not fewer.</p>
+  <ul class="points">
+<li>AI is opening two separate frontiers: finding mathematical results and helping humans understand them. <span class="at">6:18</span></li><li>One model improved a metric-embedding result in about an hour, compared with roughly one or two years of related human work. <span class="at">11:59</span></li><li>AI-generated papers are overwhelming parts of academia, while formal systems such as Lean can check whether their proofs are correct. <span class="at">15:53</span></li><li>The hardest future problem may be a proof that is valid but too large or strange for any human to understand, such as a billion-page proof of P versus NP. <span class="at">32:06</span></li><li>As AI makes technical work easier, choosing important questions, explaining ideas, and developing research taste may matter more than solving problems unaided. <span class="at">49:19</span></li><li>Education may shift toward concepts, communication, and using powerful tools well, while humans and machines still outperform either alone. <span class="at">1:19:12</span></li>  </ul>
+<blockquote><p>“Maybe it&#39;s a blessing that it&#39;s a billion page proof.” [34:22]</p></blockquote><p class="for">Worth your time if you wonder whether AI will replace mathematicians—or change what being one means.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>“AI solve a millennium problems or have a lean proof of them.”
+<span class="at">7:01</span><span class="why">AI may reach landmark-problem territory, not merely assist researchers.</span>      </li>
+      <li>A model solved in one hour a nontrivial improvement on a problem the speaker had worked on for about two years.
+<span class="at">11:59</span><span class="why">AI compressed years of research effort into roughly an hour.</span>      </li>
+      <li>A billion-page proof of P versus NP might be correct but no human might ever understand it.
+<span class="at">32:06</span><span class="why">Mathematics could become verifiable without remaining comprehensible.</span>      </li>
+      <li>“I suspect we will need a lot more mathematicians in the future.”
+<span class="at">1:28:07</span><span class="why">Automation is expected to reduce demand, not increase it.</span>      </li>
+      <li>“I&#39;m getting reach outs from high schoolers and even occasional middle schoolers from all over the world” doing serious mathematics with AI tools.
+<span class="at">1:28:39</span><span class="why">AI is widening access to advanced mathematical exploration beyond universities.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-11-27/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>

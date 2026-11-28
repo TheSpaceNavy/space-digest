@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:41:08 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>If AI Can Do the Math, What Do the Mathematicians Do?</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261128-if-ai-can-do-the-math-what-do-the-mathematicians-do/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261128-if-ai-can-do-the-math-what-do-the-mathematicians-do/</guid>
+      <pubDate>Sat, 28 Nov 2026 22:39:44 +0000</pubDate>
+      <description>AI may solve mathematics faster than humans can understand it—and that could create more mathematicians, not fewer.</description>
+    </item>
     <item>
       <title>Replay: From Swipe to Scale: How Tinder Became #1 (2024)</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261127-replay-from-swipe-to-scale-how-tinder-became-1-2024/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261113-2581-protect-our-parks-18/</guid>
       <pubDate>Fri, 13 Nov 2026 19:13:40 +0000</pubDate>
       <description>A conspiracy forum, a frozen ship, and a disputed relic all make certainty look surprisingly fragile.</description>
-    </item>
-    <item>
-      <title>The Next Era of Games: Mods, Agents, and Infinite Worlds</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261112-the-next-era-of-games-mods-agents-and-infinite-worlds/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261112-the-next-era-of-games-mods-agents-and-infinite-worlds/</guid>
-      <pubDate>Thu, 12 Nov 2026 18:19:52 +0000</pubDate>
-      <description>AI could turn games from fixed products into worlds players build, remix, and reshape while playing.</description>
     </item>
   </channel>
 </rss>
