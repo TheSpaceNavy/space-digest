@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:50:22 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why the Road to Rosie Starts With a Vacuum | Matic</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261129-why-the-road-to-rosie-starts-with-a-vacuum-matic/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261129-why-the-road-to-rosie-starts-with-a-vacuum-matic/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:49:16 +0000</pubDate>
+      <description>The fastest route to Rosie may be a cheap floor robot that earns your trust one household at a time.</description>
+    </item>
+    <item>
+      <title>The Personal Software People Are Actually Building With AI</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261129-the-personal-software-people-are-actually-building-with-ai/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261129-the-personal-software-people-are-actually-building-with-ai/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:49:05 +0000</pubDate>
+      <description>AI is not killing software; it is helping people build smaller tools that fit their exact work.</description>
+    </item>
     <item>
       <title>If AI Can Do the Math, What Do the Mathematicians Do?</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261128-if-ai-can-do-the-math-what-do-the-mathematicians-do/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261113-washington-is-taking-control-of-ai/</guid>
       <pubDate>Sat, 14 Nov 2026 07:33:59 +0000</pubDate>
       <description>Jensen Huang’s exit is turning a corporate scandal into a new U.S.–China technology crackdown.</description>
-    </item>
-    <item>
-      <title>Every Day Is Zero Day | Wiz CTO Ami Luttwak</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261113-every-day-is-zero-day-wiz-cto-ami-luttwak/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261113-every-day-is-zero-day-wiz-cto-ami-luttwak/</guid>
-      <pubDate>Fri, 13 Nov 2026 19:11:55 +0000</pubDate>
-      <description>AI is shrinking the gap between finding a weakness and using it, forcing defenders to attack themselves every day.</description>
-    </item>
-    <item>
-      <title>#2581 - Protect Our Parks 18</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261113-2581-protect-our-parks-18/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261113-2581-protect-our-parks-18/</guid>
-      <pubDate>Fri, 13 Nov 2026 19:13:40 +0000</pubDate>
-      <description>A conspiracy forum, a frozen ship, and a disputed relic all make certainty look surprisingly fragile.</description>
     </item>
   </channel>
 </rss>
