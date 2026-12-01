@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:29:35 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What Happens When Making the Game Becomes the Game? | Spawn</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261201-what-happens-when-making-the-game-becomes-the-game-spawn/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261201-what-happens-when-making-the-game-becomes-the-game-spawn/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:26:45 +0000</pubDate>
+      <description>AI may not just make games faster—it may turn making the game into the game.</description>
+    </item>
     <item>
       <title>What Actually Makes a Startup Defensible? | Andrey Fradkin</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261130-what-actually-makes-a-startup-defensible-andrey-fradkin/</link>
@@ -20,6 +27,13 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261130-top-neuroscientist-my-dead-husband-appeared-at-my-bedside/</guid>
       <pubDate>Mon, 30 Nov 2026 23:18:44 +0000</pubDate>
       <description>A psychiatrist’s grief becomes a case for messages from the dead, strange signs, and senses science may have overlooked.</description>
+    </item>
+    <item>
+      <title>The Hidden Story Behind Christmas | An Advent Journey</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261130-the-hidden-story-behind-christmas-an-advent-journey/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261130-the-hidden-story-behind-christmas-an-advent-journey/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:26:12 +0000</pubDate>
+      <description>Christmas begins not in Bethlehem, but in a promise made immediately after humanity’s first fall.</description>
     </item>
     <item>
       <title>Shocking Evidence for Life After Death? (John Burke) | Ep. 607</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261116-hes-been-abducted-by-aliens-over-100-times-and-has-proof/</guid>
       <pubDate>Mon, 16 Nov 2026 20:11:46 +0000</pubDate>
       <description>A lifelong experiencer claims aliens harvest human reproductive cells, control minds, and may be preparing to join society.</description>
-    </item>
-    <item>
-      <title>Alex Imas &amp; Tyler Cowen | AI Is Moving Fast. Why Isn’t the Economy?</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261116-alex-imas-tyler-cowen-ai-is-moving-fast-why-isnt-the-economy/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261116-alex-imas-tyler-cowen-ai-is-moving-fast-why-isnt-the-economy/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:10:37 +0000</pubDate>
-      <description>AI is improving fast, but the economy may be waiting on organizations, workers, and institutions to catch up.</description>
-    </item>
-    <item>
-      <title>5 Questions That Could Reshape AI</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261116-5-questions-that-could-reshape-ai/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261116-5-questions-that-could-reshape-ai/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:10:03 +0000</pubDate>
-      <description>Anthropic’s IPO could become the clearest public test yet of whether AI spending can produce real business value.</description>
     </item>
   </channel>
 </rss>
