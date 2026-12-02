@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:00:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:10 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>What Happens When Making the Game Becomes the Game? | Spawn</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261201-what-happens-when-making-the-game-becomes-the-game-spawn/</guid>
       <pubDate>Tue, 01 Dec 2026 11:26:45 +0000</pubDate>
       <description>AI may not just make games faster—it may turn making the game into the game.</description>
+    </item>
+    <item>
+      <title>OpenAI Says the Future Must Stay in Human Hands</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261201-openai-says-the-future-must-stay-in-human-hands/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261201-openai-says-the-future-must-stay-in-human-hands/</guid>
+      <pubDate>Tue, 01 Dec 2026 23:54:20 +0000</pubDate>
+      <description>AI leaders now agree humans should stay in control, but they have not agreed on what that means.</description>
+    </item>
+    <item>
+      <title>#2589 - Bobby Lee</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261201-2589-bobby-lee/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261201-2589-bobby-lee/</guid>
+      <pubDate>Tue, 01 Dec 2026 23:55:16 +0000</pubDate>
+      <description>Loneliness, weak institutions, and cheap goods all carry hidden costs that society keeps ignoring.</description>
     </item>
     <item>
       <title>What Actually Makes a Startup Defensible? | Andrey Fradkin</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261117-can-ai-learn-to-improve-itself-recursive-self-improvement/</guid>
       <pubDate>Tue, 17 Nov 2026 20:37:38 +0000</pubDate>
       <description>AI can already speed up AI research, but its biggest weakness is knowing which ideas matter.</description>
-    </item>
-    <item>
-      <title>Wonder Is the Antidote to Cynicism (Malcolm Guite) | Ep. 605</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261116-wonder-is-the-antidote-to-cynicism-malcolm-guite-ep-605/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261116-wonder-is-the-antidote-to-cynicism-malcolm-guite-ep-605/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:09:51 +0000</pubDate>
-      <description>Wonder, not cynicism, can lead people from beauty toward goodness, faith, and a richer sense of home.</description>
-    </item>
-    <item>
-      <title>He’s Been Abducted By ALIENS Over 100 Times (And Has Proof!)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261116-hes-been-abducted-by-aliens-over-100-times-and-has-proof/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261116-hes-been-abducted-by-aliens-over-100-times-and-has-proof/</guid>
-      <pubDate>Mon, 16 Nov 2026 20:11:46 +0000</pubDate>
-      <description>A lifelong experiencer claims aliens harvest human reproductive cells, control minds, and may be preparing to join society.</description>
     </item>
   </channel>
 </rss>
