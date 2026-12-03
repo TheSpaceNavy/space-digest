@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:24:30 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>#2590 - Helen Andrews</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261202-2590-helen-andrews/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261202-2590-helen-andrews/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:18:56 +0000</pubDate>
+      <description>The episode argues that feminized institutions trade blunt conflict and risk-taking for safety, sympathy, and political conformity.</description>
+    </item>
     <item>
       <title>What Happens When Making the Game Becomes the Game? | Spawn</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261201-what-happens-when-making-the-game-becomes-the-game-spawn/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261117-how-business-ai-use-is-changing/</guid>
       <pubDate>Wed, 18 Nov 2026 08:51:37 +0000</pubDate>
       <description>Business AI use is rising far faster than costs, as companies switch models to chase better deals.</description>
-    </item>
-    <item>
-      <title>Can AI Learn to Improve Itself? | Recursive Self-Improvement</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261117-can-ai-learn-to-improve-itself-recursive-self-improvement/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261117-can-ai-learn-to-improve-itself-recursive-self-improvement/</guid>
-      <pubDate>Tue, 17 Nov 2026 20:37:38 +0000</pubDate>
-      <description>AI can already speed up AI research, but its biggest weakness is knowing which ideas matter.</description>
     </item>
   </channel>
 </rss>
