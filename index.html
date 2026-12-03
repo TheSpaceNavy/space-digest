@@ -132,10 +132,124 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Thursday 3 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">2
+     episodes</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+      <button class="chip" data-show="the-ai-daily-brief-artificial">The AI Daily Brief <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="is ai breaking cryptography? what the latest results actually mean | a16z frontier"
+         data-released="2026-12-02" data-done="2026-12-03T06:27">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261202-is-ai-breaking-cryptography-what-the-latest-results-actually/">Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier</a></h2>
+  <p class="meta">The a16z Show · 2 December 2026 · 57 min<span class="done"> · written up 3 December at 06:27</span></p>
+  <p class="hook">A headline-grabbing AI attack may be real mathematics—but still nowhere near a real-world break.</p>
+  <ul class="points">
+<li>The reported attack needs a nonexistent quantum computer and keys far larger than those in use today. <span class="at">2:21</span></li><li>Cryptography depends on hard problems tested openly for years, not simply on nobody having solved them yet. <span class="at">4:03</span></li><li>Even if every efficiently checkable problem had an efficient solution, limited computing resources might still protect cryptography. <span class="at">14:10</span></li><li>Post-quantum upgrades cannot wait because attackers can save encrypted data today and decrypt it later. <span class="at">19:04</span></li><li>Replacing cryptography is difficult when keys are buried in satellites, underwater systems, old software, and other hardware. <span class="at">33:30</span></li><li>The first practical step is a funded inventory showing where every important cryptographic system lives. <span class="at">53:02</span></li>  </ul>
+<blockquote><p>“Security is a lifestyle.” [52:29]</p></blockquote><p class="for">Worth your time if you want a clear reality check on AI, quantum computing, and cryptography.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>Breaking one email would require \(2^{1000}\) operations, beyond the universe’s theoretical computing capacity.
+<span class="at">15:25</span><span class="why">The attack sounds alarming, but the numbers make it physically impossible.</span>      </li>
+      <li>“There was this certificate authority part of the PKI that set their root private key to was it three or four? Like it was four, literally four.”
+<span class="at">39:02</span><span class="why">Readers assume certificate authorities protect their most important keys carefully.</span>      </li>
+      <li>“I actually think at this point we&#39;ve gotten all three ways to build VK proof systems fast enough that you could plausibly generate a proof that does all three in less than call it two seconds on a phone.”
+<span class="at">— Ian</span><span class="at">46:24</span><span class="why">Triple protection sounds too slow for an ordinary phone.</span>      </li>
+      <li>“If RSA is broken, uh, you&#39;ve got far bigger problems than than than Bitcoin.”
+<span class="at">27:17</span><span class="why">A cryptography failure would threaten much more than cryptocurrency.</span>      </li>
+    </ol>
+  </div>
+</article>
+<article class="entry" data-show="the-ai-daily-brief-artificial" data-title="bezos is back with america’s best open ai model"
+         data-released="2026-12-02" data-done="2026-12-03T06:26">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-ai-daily-brief-artificial/20261202-bezos-is-back-with-americas-best-open-ai-model/">Bezos Is Back With America’s Best Open AI Model</a></h2>
+  <p class="meta">The AI Daily Brief · 2 December 2026 · 30 min<span class="done"> · written up 3 December at 06:26</span></p>
+  <p class="hook">Amazon’s surprise trillion-parameter model may matter less for brilliance than for making AI cheaper, private, and interchangeable.</p>
+  <ul class="points">
+<li>Meta’s $299 Muse Charm can handle phone-like tasks, but its price and dependence on personal Meta accounts may limit its appeal. <span class="at">2:49</span></li><li>OpenAI is forecasting huge spending and losses, while critics say its free users have become a costly burden. <span class="at">4:27</span></li><li>Google plans to turn Search into a proactive personal agent as search volume falls sharply. <span class="at">8:13</span></li><li>Amazon unexpectedly released Ergo, a 1.1-trillion-parameter open model promoted by retired CEO Jeff Bezos. <span class="at">19:18</span></li><li>Ergo is the first US-developed open model above one trillion parameters, though it still trails leading private systems. <span class="at">21:37</span></li><li>Amazon may use open models to sell cloud infrastructure, letting businesses run private, cheaper, customized AI without choosing the best model. <span class="at">26:10</span></li>  </ul>
+<blockquote><p>&#34;Ergo wants vision so bad.&#34; — Victor M [24:00]</p></blockquote><p class="for">Worth your time if you care whether cheaper open AI can reshape the cloud business.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>The free users everyone used to brag about are now the most expensive thing OpenAI has.
+<span class="at">— Shirley Lynn’s friend, as quoted by Shirley Lynn</span><span class="at">5:29</span><span class="why">OpenAI’s celebrated user growth may be worsening its economics.</span>      </li>
+      <li>Search volume was falling at a 40% annualized pace in October.
+<span class="at">9:23</span><span class="why">The decline is far steeper than many readers would assume.</span>      </li>
+      <li>Ergo’s benchmark run cost $1.67 per task, versus $368 for Kimi K3.1 Pro.
+<span class="at">22:51</span><span class="why">The gap is vastly larger than a normal efficiency improvement.</span>      </li>
+      <li>&#34;Ergo wants vision so bad&#34; and tried downloading an image-captioning model to process images.
+<span class="at">— Victor M</span><span class="at">24:00</span><span class="why">A major new model unexpectedly lacked native image understanding.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-02/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
