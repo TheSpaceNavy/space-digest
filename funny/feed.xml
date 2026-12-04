@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Fri, 04 Dec 2026 13:00:26 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:05:18 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The White House: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-04/</link>
+    <guid isPermaLink="false">funny:the-white-house/20261203-president-trump-signs-the-bipartisan-american-affordability</guid>
+    <pubDate>Fri, 04 Dec 2026 13:04:10 +0000</pubDate>
+    <description>2 funny bits: “I said, wait a minute, this is April Fool&#39;s Day, right? Because for years, for 18 years they&#39;ve been trying to get it done. And all of a sudden, it just happened.”</description>
+  </item>
   <item>
     <title>The Michael Knowles Show: Ep. 2115 - SCOTUS Makes The Dumbest Arguments For Banning AR-15s I&#39;ve Ever Heard</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-04/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-ben-shapiro-show/20261118-everything-you-need-to-know-about-the-tech-meltdown</guid>
     <pubDate>Wed, 18 Nov 2026 21:04:44 +0000</pubDate>
     <description>1 funny bit: “Sometimes the anti virus software that you downloaded if you did it for free actually contained the bug, right?”</description>
-  </item>
-  <item>
-    <title>The Matt Walsh Show: Ep. 1876 - Are We Under Cyberattack? Everything You Need To Know About The Tech Outages</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-18/</link>
-    <guid isPermaLink="false">funny:the-matt-walsh-show/20261118-ep-1876-are-we-under-cyberattack-everything-you-need-to-know</guid>
-    <pubDate>Wed, 18 Nov 2026 21:05:33 +0000</pubDate>
-    <description>3 funny bits: “Now, the description of this video refers to the bird as an alleged pterodactyl, which I&#39;m willing to bet is the first time in history that the phrase alleged pterodactyl has been used.”</description>
   </item>
 </channel>
 </rss>
