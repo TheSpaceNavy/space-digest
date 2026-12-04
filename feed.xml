@@ -5,8 +5,43 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:00:06 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why OpenAI and Anthropic Must Release Their Secret Models</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261203-why-openai-and-anthropic-must-release-their-secret-models/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261203-why-openai-and-anthropic-must-release-their-secret-models/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:51:58 +0000</pubDate>
+      <description>The episode argues that AI labs should release powerful models publicly before letting them build even stronger successors.</description>
+    </item>
+    <item>
+      <title>Why It Still Matters to Know What’s AI | Pangram’s Max Spero</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261203-why-it-still-matters-to-know-whats-ai-pangrams-max-spero/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261203-why-it-still-matters-to-know-whats-ai-pangrams-max-spero/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:52:30 +0000</pubDate>
+      <description>AI detection matters less for punishment than for knowing whose thoughts, work, and effort you are actually seeing.</description>
+    </item>
+    <item>
+      <title>5 Objections to Near-Death Experiences (Answered) | Last Call Ep. 43</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261203-5-objections-to-near-death-experiences-answered-last-call-ep/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261203-5-objections-to-near-death-experiences-answered-last-call-ep/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:51:22 +0000</pubDate>
+      <description>Near-death experiences may offer evidence of consciousness beyond the brain, including accurate details people could not see.</description>
+    </item>
+    <item>
+      <title>#362 Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261203-362-chase-rice-country-star-opens-up-about-the-childhood/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261203-362-chase-rice-country-star-opens-up-about-the-childhood/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:53:58 +0000</pubDate>
+      <description>Childhood abuse, grief, fame, and addiction shaped a country star who finally stopped chasing approval.</description>
+    </item>
+    <item>
+      <title>#2591 - Derek, More Plates More Dates</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261203-2591-derek-more-plates-more-dates/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261203-2591-derek-more-plates-more-dates/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:55:15 +0000</pubDate>
+      <description>The conversation challenges easy health fixes while revealing how drugs, AI, gaming, and business incentives can quietly reshape behavior.</description>
+    </item>
     <item>
       <title>Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261202-is-ai-breaking-cryptography-what-the-latest-results-actually/</link>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261119-how-fast-should-we-build-superintelligence-nick-bostrom/</guid>
       <pubDate>Thu, 19 Nov 2026 19:26:17 +0000</pubDate>
       <description>Superintelligence may deserve a short delay—but waiting too long could cost millions of lives and humanity’s future.</description>
-    </item>
-    <item>
-      <title>#358 Ed Barnhart - Inside America’s Forgotten Pyramid Civilization</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261119-358-ed-barnhart-inside-americas-forgotten-pyramid/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261119-358-ed-barnhart-inside-americas-forgotten-pyramid/</guid>
-      <pubDate>Thu, 19 Nov 2026 19:27:16 +0000</pubDate>
-      <description>America’s first cities grew from burial grounds, shell waste and trade—not just farming or conquest.</description>
-    </item>
-    <item>
-      <title>#2583 - Bob Gymlan</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261119-2583-bob-gymlan/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261119-2583-bob-gymlan/</guid>
-      <pubDate>Thu, 19 Nov 2026 19:28:36 +0000</pubDate>
-      <description>The episode treats alien sightings, ancient mysteries, and AI as clues to a future humans may be building blindly.</description>
-    </item>
-    <item>
-      <title>Why the AI Kids Hate Astra 6.2</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261118-why-the-ai-kids-hate-astra-6-2/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261118-why-the-ai-kids-hate-astra-6-2/</guid>
-      <pubDate>Thu, 19 Nov 2026 19:25:44 +0000</pubDate>
-      <description>A model launch that looked broken to coders may reveal OpenAI is chasing cheaper, broader workplace use.</description>
-    </item>
-    <item>
-      <title>The Missing Layer for Personal AI | First Person Labs’ Ken Liu</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261118-the-missing-layer-for-personal-ai-first-person-labs-ken-liu/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261118-the-missing-layer-for-personal-ai-first-person-labs-ken-liu/</guid>
-      <pubDate>Wed, 18 Nov 2026 21:00:16 +0000</pubDate>
-      <description>Personal AI may matter less as a chatbot than as a private memory layer that follows you everywhere.</description>
-    </item>
-    <item>
-      <title>#2582 - Greg Anderson</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261118-2582-greg-anderson/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261118-2582-greg-anderson/</guid>
-      <pubDate>Wed, 18 Nov 2026 21:01:31 +0000</pubDate>
-      <description>A Pacific crossing, lockdown defiance, and war memories lead to one hard question: who gets to use force?</description>
     </item>
   </channel>
 </rss>
