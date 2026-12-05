@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Saturday 5 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="who decides which ai model is best? | arena"
+         data-released="2026-12-05" data-done="2026-12-05T07:38">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261205-who-decides-which-ai-model-is-best-arena/">Who Decides Which AI Model Is Best? | Arena</a></h2>
+  <p class="meta">The a16z Show · 5 December 2026 · 14 min<span class="done"> · written up 5 December at 07:38</span></p>
+  <p class="hook">The best AI model may be the one real people prefer, not the one that wins a fixed test.</p>
+  <ul class="points">
+<li>Arena hides model names, puts competing systems side by side, and lets users vote on which answer works better. <span class="at">4:04</span></li><li>Older benchmarks use set questions and answer keys, but they quickly become outdated as models improve. <span class="at">5:08</span></li><li>Arena pays the computing costs by selling its user-based evaluations to AI labs testing models before public release. <span class="at">6:10</span></li><li>Its founders say broad access matters because user feedback helps shape future frontier models, while neutrality can push labs toward public benefit. <span class="at">9:22</span></li><li>Arena evaluates practical problems such as unreliable answers and made-up information, rather than only measuring narrow capabilities. <span class="at">9:54</span></li><li>Anastasios predicts background agents will handle most AI work, with users seeing only a small share of the computing effort. <span class="at">11:10</span></li>  </ul>
+<blockquote><p>“Agents are the new interface to intelligence.” [11:10]</p></blockquote><p class="for">Worth your time if you want to understand how real users may reshape AI rankings and future model design.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>Arena has tens of millions of users and offers free access to competing AI models.
+<span class="at">2:59</span><span class="why">Most people would expect a benchmark to be smaller and less hands-on.</span>      </li>
+      <li>“GPT 4.0 debuted on the platform before it was in Chad GPT.”
+<span class="at">2:27</span><span class="why">People usually encounter a major model through its maker’s own product first.</span>      </li>
+      <li>Background agents may consume most AI computing, while their final reports use only 5% of the spending.
+<span class="at">11:10</span><span class="why">Users tend to picture themselves directly using models, not agents working behind the scenes.</span>      </li>
+      <li>Arena grew from a Berkeley research project into a company after its founders considered building a nonprofit.
+<span class="at">2:27</span><span class="why">A public-interest benchmark sounds more likely to remain nonprofit.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-04/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
