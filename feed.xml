@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:02:17 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sam Altman: “We’re on the Eve of the Singularity”</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261206-sam-altman-were-on-the-eve-of-the-singularity/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261206-sam-altman-were-on-the-eve-of-the-singularity/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:01:55 +0000</pubDate>
+      <description>AI could make life far richer while forcing society to decide how much intelligence and control humans should give up.</description>
+    </item>
     <item>
       <title>Who Decides Which AI Model Is Best? | Arena</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261205-who-decides-which-ai-model-is-best-arena/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261120-why-you-should-try-gemini-neon-even-if-you-love-fable/</guid>
       <pubDate>Fri, 20 Nov 2026 20:01:54 +0000</pubDate>
       <description>Gemini Neon’s biggest advantage may not be winning benchmarks, but thinking unlike ChatGPT and Claude.</description>
-    </item>
-    <item>
-      <title>Why the Agent Era Needs a New Operating System | DHH</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261120-why-the-agent-era-needs-a-new-operating-system-dhh/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261120-why-the-agent-era-needs-a-new-operating-system-dhh/</guid>
-      <pubDate>Fri, 20 Nov 2026 20:02:28 +0000</pubDate>
-      <description>AI agents could turn Linux’s old flaws into its greatest strengths—and let tiny teams build what once took entire companies.</description>
     </item>
   </channel>
 </rss>

@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Sunday 6 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="sam altman: “we’re on the eve of the singularity”"
+         data-released="2026-12-06" data-done="2026-12-06T08:01">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261206-sam-altman-were-on-the-eve-of-the-singularity/">Sam Altman: “We’re on the Eve of the Singularity”</a></h2>
+  <p class="meta">The a16z Show · 6 December 2026 · 47 min<span class="done"> · written up 6 December at 08:01</span></p>
+  <p class="hook">AI could make life far richer while forcing society to decide how much intelligence and control humans should give up.</p>
+  <ul class="points">
+<li>Sam Altman says stronger encryption must be adopted urgently because powerful mathematical models may break today’s systems. <span class="at">1:59</span></li><li>He predicts AI will enable discoveries humans could not make alone, from new games and chips to space elevators and nanobots. <span class="at">4:07</span></li><li>Altman supports limits on AI’s intelligence, saying people need to understand events and remain in control. <span class="at">6:31</span></li><li>He backs competition among leading AI companies and open source, alongside broad access to computing power and models. <span class="at">7:50</span></li><li>AI could improve everyday life dramatically even if GDP, the usual measure of economic output, declines. <span class="at">25:01</span></li><li>Large groups of AI agents could work together without a leader, ego, or pride in who gets credit. <span class="at">31:59</span></li>  </ul>
+<blockquote><p>&#34;The strangest experiential part so far of living through the singularity is how weird time has gotten.&#34; [5:26]</p></blockquote><p class="for">Worth your time if you wonder whether AI brings abundance, surrender, or both.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>&#34;I am a natural-born tech accelerationist,&#34; but Altman says his confidence in unrestricted self-improvement is &#34;not super high.&#34;
+<span class="at">— Sam Altman</span><span class="at">9:04</span><span class="why">An accelerationist would usually favor moving as fast as possible.</span>      </li>
+      <li>&#34;No human was going to write a 250,000 page proof from it.&#34;
+<span class="at">17:41</span><span class="why">A mathematical breakthrough depended on enormous machine-generated proofs.</span>      </li>
+      <li>A fleet of 10,000 AI agents can coordinate without a leader or ego.
+<span class="at">31:59</span><span class="why">Most large collaborations seem to require human leadership and social coordination.</span>      </li>
+      <li>&#34;GDP may be a terrible metric,&#34; while people’s effective quality of life rises sharply.
+<span class="at">25:01</span><span class="why">People often assume greater prosperity must show up as higher GDP.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-05/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
