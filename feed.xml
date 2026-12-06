@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:58:00 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Who Decides Which AI Model Is Best? | Arena</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261205-who-decides-which-ai-model-is-best-arena/</guid>
       <pubDate>Sat, 05 Dec 2026 13:38:57 +0000</pubDate>
       <description>The best AI model may be the one real people prefer, not the one that wins a fixed test.</description>
+    </item>
+    <item>
+      <title>A UFO Is Buried Under The House Behind Me In Estonia!</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261205-a-ufo-is-buried-under-the-house-behind-me-in-estonia/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261205-a-ufo-is-buried-under-the-house-behind-me-in-estonia/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:55:36 +0000</pubDate>
+      <description>A buried Estonian object is said to have impossible metals, psychic defenses, and a history that may be mostly myth.</description>
     </item>
     <item>
       <title>What the NSA’s Warning About AI and Encryption Actually Means</title>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261120-why-the-agent-era-needs-a-new-operating-system-dhh/</guid>
       <pubDate>Fri, 20 Nov 2026 20:02:28 +0000</pubDate>
       <description>AI agents could turn Linux’s old flaws into its greatest strengths—and let tiny teams build what once took entire companies.</description>
-    </item>
-    <item>
-      <title>#2584 - Mike Baker</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261120-2584-mike-baker/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261120-2584-mike-baker/</guid>
-      <pubDate>Fri, 20 Nov 2026 20:03:46 +0000</pubDate>
-      <description>The episode argues that America’s biggest threats may arrive quietly—through compromised systems, institutions, and incentives.</description>
     </item>
   </channel>
 </rss>

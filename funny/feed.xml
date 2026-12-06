@@ -4,7 +4,7 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sun, 06 Dec 2026 01:00:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 01:58:01 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>The White House: President Trump Delivers Remarks to the Reagan National Defense Forum</title>
@@ -12,6 +12,20 @@
     <guid isPermaLink="false">funny:the-white-house/20261205-president-trump-delivers-remarks-to-the-reagan-national</guid>
     <pubDate>Sat, 05 Dec 2026 13:42:20 +0000</pubDate>
     <description>5 funny bits: “I&#39;ve never forgotten that plane hovering over my head as I spoke. I kept looking at the structure. You think it&#39;s going to hold? It really did.”</description>
+  </item>
+  <item>
+    <title>The Ben Shapiro Show: How an Ordinary Kid Became the World&#39;s Greatest Investor</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-06/</link>
+    <guid isPermaLink="false">funny:the-ben-shapiro-show/20261205-how-an-ordinary-kid-became-the-worlds-greatest-investor</guid>
+    <pubDate>Sun, 06 Dec 2026 01:56:03 +0000</pubDate>
+    <description>5 funny bits: “Buffett said 11.5. Stanton said fine. And then the written offer showed up, and it was for 11.38, 12 and a half cents a share short. Buffett was so ticked off he refused to sell, and he started buying instead.”</description>
+  </item>
+  <item>
+    <title>The Michael Knowles Show: Bible Secrets, Prophecies, &amp; Coverups: Michael &amp; The Dead Sea Scrolls</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-06/</link>
+    <guid isPermaLink="false">funny:the-michael-knowles-show/20261205-bible-secrets-prophecies-coverups-michael-the-dead-sea</guid>
+    <pubDate>Sun, 06 Dec 2026 01:57:37 +0000</pubDate>
+    <description>4 funny bits: “The people that say Jesus, if he even existed, had a wife and a mortgage.”</description>
   </item>
   <item>
     <title>The White House: President Trump Participates in the TSMC Groundbreaking Ceremony</title>
@@ -341,20 +355,6 @@
     <guid isPermaLink="false">funny:the-michael-knowles-show/20261120-ep-2108-breaking-new-cyber-breach-targets-your-food</guid>
     <pubDate>Fri, 20 Nov 2026 20:08:11 +0000</pubDate>
     <description>2 funny bits: “Time flies like an arrow. Fruit flies like a banana. I love this comment so much. And I&#39;m going to use it. Do you get it? Time flies like an arrow. Fruit flies like a banana. Gather yourself, Michael. Compose yourself.”</description>
-  </item>
-  <item>
-    <title>The Andrew Klavan Show: Ep. 1305 - This Is Gonna Be Fun!</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-21/</link>
-    <guid isPermaLink="false">funny:the-andrew-klavan-show/20261120-ep-1305-this-is-gonna-be-fun</guid>
-    <pubDate>Sat, 21 Nov 2026 08:22:19 +0000</pubDate>
-    <description>7 funny bits: “Banking spokesman assured the nation that the glitch had not been caused by a hostile attack, though they did admit that their initial attempts to restore their customer savings were delayed when George Bailey turned out to be a fictional character.”</description>
-  </item>
-  <item>
-    <title>The Joe Rogan Experience: #2584 - Mike Baker</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-20/</link>
-    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261120-2584-mike-baker</guid>
-    <pubDate>Fri, 20 Nov 2026 20:06:27 +0000</pubDate>
-    <description>9 funny bits: “California recently passed a law where they you have to have ID now to buy creatine. &gt;&gt; What? &gt;&gt; Oh yeah. &gt;&gt; I missed that one. &gt;&gt; Oh yeah. &gt;&gt; Creatine. &gt;&gt; Creatine. Really? Yeah. Yeah. Yeah. You have to be over 18 to buy creatine. &gt;&gt; Okay. All right. Didn&#39;t see that coming. &gt;&gt; Yeah, because they don&#39;t want people getting too pumped.”</description>
   </item>
 </channel>
 </rss>
