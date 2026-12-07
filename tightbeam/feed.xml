@@ -4,8 +4,15 @@
   <title>Space Digest — Tightbeam</title>
   <link>https://thespacenavy.github.io/space-digest/tightbeam/</link>
   <description>A narrow beam on each person and subject worth following.</description>
-  <lastBuildDate>Mon, 07 Dec 2026 14:21:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 19:00:40 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/tightbeam/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Peter Diamandis · Living Through the Singularity</title>
+    <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-12-07-living-through-the-singularity/</link>
+    <guid isPermaLink="false">tightbeam:diamandis/2026-12-07-living-through-the-singularity</guid>
+    <pubDate>Mon, 07 Dec 2026 19:00:15 +0000</pubDate>
+    <description>The next three years may bring a century of progress, forcing people to rethink work, money, ownership and human purpose.</description>
+  </item>
   <item>
     <title>Peter Diamandis · Alignment, Containment, and Fear</title>
     <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-11-30-alignment-containment-and-fear/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">tightbeam:elonmusk/2026-10-12</guid>
     <pubDate>Mon, 12 Oct 2026 12:00:36 +0000</pubDate>
     <description>Elon Musk highlighted Grok shopping, Cybercab growth, chip design, and personal updates.</description>
-  </item>
-  <item>
-    <title>Elon Musk · 11 October 2026</title>
-    <link>https://thespacenavy.github.io/space-digest/tightbeam/elonmusk/2026-10-11/</link>
-    <guid isPermaLink="false">tightbeam:elonmusk/2026-10-11</guid>
-    <pubDate>Sun, 11 Oct 2026 12:01:00 +0000</pubDate>
-    <description>Elon Musk focused on AI progress, energy, and Grok’s ability to provide customer service and shop online.</description>
   </item>
 </channel>
 </rss>
