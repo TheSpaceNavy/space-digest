@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:08:14 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Sam Altman: “We’re on the Eve of the Singularity”</title>
@@ -13,6 +13,13 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261206-sam-altman-were-on-the-eve-of-the-singularity/</guid>
       <pubDate>Sun, 06 Dec 2026 14:01:55 +0000</pubDate>
       <description>AI could make life far richer while forcing society to decide how much intelligence and control humans should give up.</description>
+    </item>
+    <item>
+      <title>15 Ways to Do More With AI Right Now</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261206-15-ways-to-do-more-with-ai-right-now/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261206-15-ways-to-do-more-with-ai-right-now/</guid>
+      <pubDate>Mon, 07 Dec 2026 02:07:27 +0000</pubDate>
+      <description>AI works best when you stop treating it as a chatbot and start managing, editing, and testing it like a team.</description>
     </item>
     <item>
       <title>Who Decides Which AI Model Is Best? | Arena</title>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261121-the-professional-network-built-for-you-and-your-ai-agent/</guid>
       <pubDate>Sat, 21 Nov 2026 20:28:37 +0000</pubDate>
       <description>The next professional network may be built around trusted proof of work, with AI agents searching it for you.</description>
-    </item>
-    <item>
-      <title>Why You Should Try Gemini Neon (Even if You Love Fable)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261120-why-you-should-try-gemini-neon-even-if-you-love-fable/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261120-why-you-should-try-gemini-neon-even-if-you-love-fable/</guid>
-      <pubDate>Fri, 20 Nov 2026 20:01:54 +0000</pubDate>
-      <description>Gemini Neon’s biggest advantage may not be winning benchmarks, but thinking unlike ChatGPT and Claude.</description>
     </item>
   </channel>
 </rss>
