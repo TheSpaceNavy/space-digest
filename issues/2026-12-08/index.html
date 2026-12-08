@@ -132,10 +132,104 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Tuesday 8 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="ai is hollywood’s next pixar moment | jeffrey katzenberg"
+         data-released="2026-12-08" data-done="2026-12-08T08:46">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/">AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg</a></h2>
+  <p class="meta">The a16z Show · 8 December 2026 · 24 min<span class="done"> · written up 8 December at 08:46</span></p>
+  <p class="hook">AI could make filmmaking far cheaper and more open—but only if Hollywood and tech fix trust first.</p>
+  <ul class="points">
+<li>Katzenberg says Pixar faced fierce resistance because Disney’s hand-drawn tradition made computer animation hard to respect. <span class="at">5:11</span></li><li>He argues AI companies badly explained creativity, confusing the ability to generate images with the deeper work of creating stories. <span class="at">7:40</span></li><li>Toy Story nearly died inside Disney until Michael Eisner approved it over Roy Disney’s objections. <span class="at">12:33</span></li><li>AI should be treated as a set of tools for artists, not as a replacement for human filmmakers. <span class="at">13:39</span></li><li>The shift from analog to digital changed every part of filmmaking, and AI could trigger an equally broad transformation. <span class="at">16:54</span></li><li>Lower costs could expand animated films from five releases a year to 25, while creating more jobs and stories. <span class="at">17:56</span></li>  </ul>
+<blockquote><p>“It&#39;s not about AI making a movie, it is about AI tools helping artists make a movie.” Jeffrey Katzenberg [13:39]</p></blockquote><p class="for">Worth your time if you want to understand why creative industries keep resisting tools that later reshape them.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>80% of ideas put into development never become movies.
+<span class="at">— Jeffrey Katzenberg</span><span class="at">8:42</span><span class="why">Most people assume development means a project is likely to get made.</span>      </li>
+      <li>“That is the only reason that movie got made.”
+<span class="at">— Jeffrey Katzenberg</span><span class="at">12:33</span><span class="why">Toy Story is usually remembered as an inevitable success, not a near-miss.</span>      </li>
+      <li>A competitive animated studio currently needs half a billion dollars, but that will soon change.
+<span class="at">— Jeffrey Katzenberg</span><span class="at">17:56</span><span class="why">Animation still appears to require enormous budgets and concentrated power.</span>      </li>
+      <li>“Instead of five animated movies a year, there&#39;ll be 25.”
+<span class="at">— Jeffrey Katzenberg</span><span class="at">17:56</span><span class="why">Lower production costs could multiply output rather than simply increase profits.</span>      </li>
+      <li>“If no one owns anything, which is foundational to what they have done, we&#39;re screwed.”
+<span class="at">— Jeffrey Katzenberg</span><span class="at">21:53</span><span class="why">AI debates often treat ownership and consent as secondary to technical progress.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-07/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>

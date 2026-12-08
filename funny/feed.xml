@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Tue, 08 Dec 2026 13:00:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:48:37 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The White House: President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-08/</link>
+    <guid isPermaLink="false">funny:the-white-house/20261208-president-trump-and-the-first-lady-attend-the-49th-annual</guid>
+    <pubDate>Tue, 08 Dec 2026 14:47:46 +0000</pubDate>
+    <description>1 funny bit: “Well, everybody loves it. That&#39;s just a concept. We could leave it much less expensively the way it is with the steel exposed, but steel exposed columns are never good. They rust. And, you know, we had to save those columns.”</description>
+  </item>
   <item>
     <title>The White House: President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-08/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-michael-knowles-show/20261122-rings-of-power-is-gay-trad-wives-grand-theft-auto-michael</guid>
     <pubDate>Sun, 22 Nov 2026 20:37:26 +0000</pubDate>
     <description>2 funny bits: “The best Bond, of course, is George Len. No, no, no. I&#39;m kidding. I&#39;m kidding. The best Bond is obviously uh David Nevin. No, I&#39;m kidding.”</description>
-  </item>
-  <item>
-    <title>The Michael Knowles Show: Real &#34;Gangsters&#34; Teach Me How To Play GTA 6</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-21/</link>
-    <guid isPermaLink="false">funny:the-michael-knowles-show/20261121-real-gangsters-teach-me-how-to-play-gta-6</guid>
-    <pubDate>Sat, 21 Nov 2026 20:29:28 +0000</pubDate>
-    <description>1 funny bit: “It&#39;s realistic in the sense that real life is kind of boring most of the time. Now you get to do everything you want. Wow, crazy. This sucks. We&#39;re watching paint dry. We&#39;re literally watching paint dry in this game.”</description>
   </item>
 </channel>
 </rss>

@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:48:35 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:46:05 +0000</pubDate>
+      <description>AI could make filmmaking far cheaper and more open—but only if Hollywood and tech fix trust first.</description>
+    </item>
     <item>
       <title>The New Moses is Born (Fraddvent Episode Preview)</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-the-new-moses-is-born-fraddvent-episode-preview/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261123-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo/</guid>
       <pubDate>Mon, 23 Nov 2026 20:59:56 +0000</pubDate>
       <description>Nvidia’s CEO returned after Washington said he posed no security risk, raising fears that AI companies are now too important to challenge.</description>
-    </item>
-    <item>
-      <title>The One-Person Biotech | OpenAI Life Sciences</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261123-the-one-person-biotech-openai-life-sciences/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261123-the-one-person-biotech-openai-life-sciences/</guid>
-      <pubDate>Mon, 23 Nov 2026 21:00:44 +0000</pubDate>
-      <description>AI may turn drug research from a chain of bottlenecks into a process that can learn continuously.</description>
     </item>
   </channel>
 </rss>
