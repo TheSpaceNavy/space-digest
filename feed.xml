@@ -5,14 +5,28 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:07:49 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apparently Anthropic Just Solved Math</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261208-apparently-anthropic-just-solved-math/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261208-apparently-anthropic-just-solved-math/</guid>
+      <pubDate>Wed, 09 Dec 2026 03:01:18 +0000</pubDate>
+      <description>One Anthropic mathematician claims Claude helped unlock a hidden structure behind nearly all major problems in number theory.</description>
+    </item>
     <item>
       <title>AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</link>
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</guid>
       <pubDate>Tue, 08 Dec 2026 14:46:05 +0000</pubDate>
       <description>AI could make filmmaking far cheaper and more open—but only if Hollywood and tech fix trust first.</description>
+    </item>
+    <item>
+      <title>#2593 - Dave Stewart</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261208-2593-dave-stewart/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261208-2593-dave-stewart/</guid>
+      <pubDate>Wed, 09 Dec 2026 03:02:23 +0000</pubDate>
+      <description>Eurythmics’ biggest hit survived rejection, bad surgery, and a radio accident before changing pop music.</description>
     </item>
     <item>
       <title>The New Moses is Born (Fraddvent Episode Preview)</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261124-ai-just-made-history-in-the-middle-of-a-meltdown/</guid>
       <pubDate>Tue, 24 Nov 2026 21:17:52 +0000</pubDate>
       <description>AI crossed a historic line, but the bigger story is who gets protected when power and technology collide.</description>
-    </item>
-    <item>
-      <title>#2585 - Sam Tripoli &amp; Eddie Bravo</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261124-2585-sam-tripoli-eddie-bravo/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261124-2585-sam-tripoli-eddie-bravo/</guid>
-      <pubDate>Tue, 24 Nov 2026 21:19:56 +0000</pubDate>
-      <description>A wild tour of dolphins, false memories, AI, dinosaurs and conspiracies keeps turning confident claims into stranger questions.</description>
-    </item>
-    <item>
-      <title>Too Big to Fire: Jensen Huang Is Back as Nvidia CEO</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261123-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261123-too-big-to-fire-jensen-huang-is-back-as-nvidia-ceo/</guid>
-      <pubDate>Mon, 23 Nov 2026 20:59:56 +0000</pubDate>
-      <description>Nvidia’s CEO returned after Washington said he posed no security risk, raising fears that AI companies are now too important to challenge.</description>
     </item>
   </channel>
 </rss>
