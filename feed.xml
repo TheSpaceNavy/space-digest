@@ -5,8 +5,29 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:36:52 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Quiet Nationalization of AI</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-the-quiet-nationalization-of-ai/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-the-quiet-nationalization-of-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 03:29:10 +0000</pubDate>
+      <description>AI labs are becoming part of the national-security system, with decisions moving behind closed doors.</description>
+    </item>
+    <item>
+      <title>The Parts Bottlenecking American Manufacturing | Amca</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261209-the-parts-bottlenecking-american-manufacturing-amca/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261209-the-parts-bottlenecking-american-manufacturing-amca/</guid>
+      <pubDate>Thu, 10 Dec 2026 03:29:44 +0000</pubDate>
+      <description>America’s manufacturing problem is not just missing factories—it is missing engineering knowledge and usable part designs.</description>
+    </item>
+    <item>
+      <title>#2594 - Luke Reagan</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261209-2594-luke-reagan/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261209-2594-luke-reagan/</guid>
+      <pubDate>Thu, 10 Dec 2026 03:31:01 +0000</pubDate>
+      <description>Hidden cities, vanished predators, and an AI breakthrough that may not exist all challenge familiar stories about the past.</description>
+    </item>
     <item>
       <title>Apparently Anthropic Just Solved Math</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261208-apparently-anthropic-just-solved-math/</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261125-2586-jocko-willink/</guid>
       <pubDate>Wed, 25 Nov 2026 21:39:35 +0000</pubDate>
       <description>The conversation argues that freedom, resilience, and responsibility matter more than systems promising safety or equal results.</description>
-    </item>
-    <item>
-      <title>Why This Japanese Monk Has a Piece Of The Roswell UFO</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261124-why-this-japanese-monk-has-a-piece-of-the-roswell-ufo/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261124-why-this-japanese-monk-has-a-piece-of-the-roswell-ufo/</guid>
-      <pubDate>Tue, 24 Nov 2026 21:18:40 +0000</pubDate>
-      <description>A Japanese monk’s Roswell relics come with extraordinary stories—and one of his best Moon photos came from Iran.</description>
-    </item>
-    <item>
-      <title>REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261124-replay-the-story-of-apple-pay-jennifer-bailey-2024/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261124-replay-the-story-of-apple-pay-jennifer-bailey-2024/</guid>
-      <pubDate>Tue, 24 Nov 2026 21:18:04 +0000</pubDate>
-      <description>Apple Pay won by solving a three-sided problem: banks, merchants, and customers had to benefit at once.</description>
-    </item>
-    <item>
-      <title>AI Just Made History in the Middle of a Meltdown</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261124-ai-just-made-history-in-the-middle-of-a-meltdown/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261124-ai-just-made-history-in-the-middle-of-a-meltdown/</guid>
-      <pubDate>Tue, 24 Nov 2026 21:17:52 +0000</pubDate>
-      <description>AI crossed a historic line, but the bigger story is who gets protected when power and technology collide.</description>
     </item>
   </channel>
 </rss>
