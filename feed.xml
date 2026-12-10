@@ -5,14 +5,28 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:52:57 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261210-the-zero-person-biotech-tacit-labs-nicole-fitzgerald/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261210-the-zero-person-biotech-tacit-labs-nicole-fitzgerald/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:49:53 +0000</pubDate>
+      <description>The next biotech breakthrough may come from AI systems that run experiments, not just answer scientific questions.</description>
+    </item>
     <item>
       <title>The Quiet Nationalization of AI</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-the-quiet-nationalization-of-ai/</link>
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-the-quiet-nationalization-of-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 03:29:10 +0000</pubDate>
       <description>AI labs are becoming part of the national-security system, with decisions moving behind closed doors.</description>
+    </item>
+    <item>
+      <title>#364 Alex White - NSA Engineer&#39;s Account of Snowden and the Biggest Leak in US History</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:51:13 +0000</pubDate>
+      <description>A former intelligence engineer says the biggest privacy threats are ordinary apps, silent phone exploits, and devices we trust.</description>
     </item>
     <item>
       <title>The Parts Bottlenecking American Manufacturing | Amca</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261125-replay-principles-and-algorithms-for-work-and-life-ray-dalio/</guid>
       <pubDate>Wed, 25 Nov 2026 21:38:21 +0000</pubDate>
       <description>Better decisions come from testing your beliefs, knowing your limits, and spreading risk—not from being right alone.</description>
-    </item>
-    <item>
-      <title>How to Talk About AI at Thanksgiving</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261125-how-to-talk-about-ai-at-thanksgiving/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261125-how-to-talk-about-ai-at-thanksgiving/</guid>
-      <pubDate>Thu, 26 Nov 2026 09:53:28 +0000</pubDate>
-      <description>AI arguments at Thanksgiving work better when skeptics are invited in, not pressured to agree.</description>
-    </item>
-    <item>
-      <title>#2586 - Jocko Willink</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261125-2586-jocko-willink/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261125-2586-jocko-willink/</guid>
-      <pubDate>Wed, 25 Nov 2026 21:39:35 +0000</pubDate>
-      <description>The conversation argues that freedom, resilience, and responsibility matter more than systems promising safety or equal results.</description>
     </item>
   </channel>
 </rss>
