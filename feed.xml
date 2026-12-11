@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:19:35 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald</title>
@@ -22,11 +22,32 @@
       <description>AI labs are becoming part of the national-security system, with decisions moving behind closed doors.</description>
     </item>
     <item>
+      <title>Ranking the Animals I Most Want to Kill | John Henry Spann | Last Call Ep. 44</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261210-ranking-the-animals-i-most-want-to-kill-john-henry-spann/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261210-ranking-the-animals-i-most-want-to-kill-john-henry-spann/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:50 +0000</pubDate>
+      <description>The episode argues that hunting can build virtue by making people face nature, danger, death, and responsibility.</description>
+    </item>
+    <item>
+      <title>I Made 47 Predictions About AI. Here’s How I Did</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-i-made-47-predictions-about-ai-heres-how-i-did/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-i-made-47-predictions-about-ai-heres-how-i-did/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:13:21 +0000</pubDate>
+      <description>The AI forecast went better than expected—but the judges agreed on fewer than half the predictions.</description>
+    </item>
+    <item>
       <title>#364 Alex White - NSA Engineer&#39;s Account of Snowden and the Biggest Leak in US History</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</link>
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</guid>
       <pubDate>Thu, 10 Dec 2026 15:51:13 +0000</pubDate>
       <description>A former intelligence engineer says the biggest privacy threats are ordinary apps, silent phone exploits, and devices we trust.</description>
+    </item>
+    <item>
+      <title>#2595 - Jessica Jackson &amp; Josh Dubin</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261210-2595-jessica-jackson-josh-dubin/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261210-2595-jessica-jackson-josh-dubin/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:14:28 +0000</pubDate>
+      <description>A broken supervision system can turn work, illness, or taking out the trash into a path back to prison.</description>
     </item>
     <item>
       <title>The Parts Bottlenecking American Manufacturing | Amca</title>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261126-how-anthropic-went-from-anti-product-to-81b-a-year/</guid>
       <pubDate>Thu, 26 Nov 2026 22:03:32 +0000</pubDate>
       <description>Anthropic became an AI leader by giving up its plan to avoid products and betting early on coding agents.</description>
-    </item>
-    <item>
-      <title>5 Famous Philosophical Dilemmas Explained | Dr. Alex Plato | Last Call Ep. 42</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261126-5-famous-philosophical-dilemmas-explained-dr-alex-plato-last/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261126-5-famous-philosophical-dilemmas-explained-dr-alex-plato-last/</guid>
-      <pubDate>Thu, 26 Nov 2026 22:03:19 +0000</pubDate>
-      <description>These dilemmas reveal why truth, freedom, and even God may matter more than comfort or easy answers.</description>
-    </item>
-    <item>
-      <title>#2587 - Anthony Kim</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261126-2587-anthony-kim/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261126-2587-anthony-kim/</guid>
-      <pubDate>Thu, 26 Nov 2026 22:04:41 +0000</pubDate>
-      <description>A golf prodigy survived violence, addiction, suicidal thoughts, and severe illness before making an astonishing comeback.</description>
-    </item>
-    <item>
-      <title>Replay: Principles and Algorithms for Work and Life | Ray Dalio (2019)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261125-replay-principles-and-algorithms-for-work-and-life-ray-dalio/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261125-replay-principles-and-algorithms-for-work-and-life-ray-dalio/</guid>
-      <pubDate>Wed, 25 Nov 2026 21:38:21 +0000</pubDate>
-      <description>Better decisions come from testing your beliefs, knowing your limits, and spreading risk—not from being right alone.</description>
     </item>
   </channel>
 </rss>
