@@ -132,10 +132,104 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Friday 11 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="the missing layer between ai models and real work | benedict evans &amp; steven sinofsky"
+         data-released="2026-12-11" data-done="2026-12-11T10:21">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/">The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky</a></h2>
+  <p class="meta">The a16z Show · 11 December 2026 · 55 min<span class="done"> · written up 11 December at 10:21</span></p>
+  <p class="hook">AI may create more work than it removes unless someone invents better ways to use it.</p>
+  <ul class="points">
+<li>AI has moved from a tech story to a Wall Street story because major cloud companies now spend more on infrastructure than they generate in cash. <span class="at">1:27</span></li><li>The companies building AI infrastructure may capture surprisingly little value, much like mobile networks, internet providers, and PC makers did. <span class="at">5:46</span></li><li>AI use is concentrated among technical power users, while most people still use it only occasionally despite widespread awareness. <span class="at">6:45</span></li><li>Giving workers an AI tool changes little without new workflows, training, integration, and sustained efforts to change how the company operates. <span class="at">15:50</span></li><li>AI may increase workloads by producing more material for teachers, lawyers, and courts to review than they can handle efficiently. <span class="at">25:28</span></li><li>The biggest AI opportunities may come from making current work radically faster or enabling entirely new business questions. <span class="at">33:13</span></li>  </ul>
+<blockquote><p>“The user interface of chat ... would be the most natural and least effective at the same time.” [42:22]</p></blockquote><p class="for">Worth your time if you want a grounded view of what AI can—and cannot—change at work.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>The global mobile-phone networking industry makes about a trillion dollars in annual revenue, spends roughly $200 billion on capital expenditure, and still makes no money.
+<span class="at">— Benedict Evans</span><span class="at">5:16</span><span class="why">Readers might assume infrastructure that transformed billions of lives must capture substantial profits.</span>      </li>
+      <li>“The median is 15” dollars per month per employee, while the top 1% of the sample spends 10,000 dollars.
+<span class="at">— Benedict Evans</span><span class="at">7:15</span><span class="why">Broad AI adoption hides an enormous gap between typical users and technical power users.</span>      </li>
+      <li>An eighth-grade teacher now receives four-page AI-generated papers instead of one-page assignments.
+<span class="at">25:57</span><span class="why">AI was expected to reduce routine work, not multiply the material requiring human evaluation.</span>      </li>
+      <li>“The user interface of chat ... would be the most natural and least effective at the same time.”
+<span class="at">42:22</span><span class="why">Readers might expect conversation to be the obvious best interface for AI.</span>      </li>
+      <li>“If my life is ... trying to extract a CSV so that I can put it into Excel ... that should have been fixed in the year of our Lord 2026.”
+<span class="at">52:05</span><span class="why">Readers might assume routine document-to-spreadsheet conversion was already solved.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-10/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>

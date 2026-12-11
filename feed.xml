@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:23:43 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:21:39 +0000</pubDate>
+      <description>AI may create more work than it removes unless someone invents better ways to use it.</description>
+    </item>
     <item>
       <title>The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261210-the-zero-person-biotech-tacit-labs-nicole-fitzgerald/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261126-replay-on-food-as-medicine-2020/</guid>
       <pubDate>Thu, 26 Nov 2026 22:03:47 +0000</pubDate>
       <description>Food can act like medicine, but only when healthy choices are affordable, easy, and built into daily life.</description>
-    </item>
-    <item>
-      <title>How Anthropic Went From Anti-Product to $81B a Year</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261126-how-anthropic-went-from-anti-product-to-81b-a-year/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261126-how-anthropic-went-from-anti-product-to-81b-a-year/</guid>
-      <pubDate>Thu, 26 Nov 2026 22:03:32 +0000</pubDate>
-      <description>Anthropic became an AI leader by giving up its plan to avoid products and betting early on coding agents.</description>
     </item>
   </channel>
 </rss>
