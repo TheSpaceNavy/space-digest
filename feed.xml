@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:14:20 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What If Superintelligence Belonged to Everyone? | Prime Intellect</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261212-what-if-superintelligence-belonged-to-everyone-prime/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261212-what-if-superintelligence-belonged-to-everyone-prime/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:10:44 +0000</pubDate>
+      <description>Superintelligence may emerge from competing networks of agents—not one all-powerful AI—and that could preserve human choice.</description>
+    </item>
     <item>
       <title>The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261127-replay-from-swipe-to-scale-how-tinder-became-1-2024/</guid>
       <pubDate>Fri, 27 Nov 2026 22:23:03 +0000</pubDate>
       <description>Tinder grew by making small, trusted communities—not by broadcasting to everyone at once.</description>
-    </item>
-    <item>
-      <title>AI is Too Big to Fail</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261127-ai-is-too-big-to-fail/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261127-ai-is-too-big-to-fail/</guid>
-      <pubDate>Fri, 27 Nov 2026 22:22:52 +0000</pubDate>
-      <description>AI may not get a bank-style bailout—but national security could make letting it fail impossible.</description>
     </item>
   </channel>
 </rss>

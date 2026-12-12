@@ -4,8 +4,22 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sat, 12 Dec 2026 13:00:25 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:14:22 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Ben Shapiro Show: What If America Never Pays Back Its Debt?</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-12/</link>
+    <guid isPermaLink="false">funny:the-ben-shapiro-show/20261212-what-if-america-never-pays-back-its-debt</guid>
+    <pubDate>Sat, 12 Dec 2026 17:13:59 +0000</pubDate>
+    <description>1 funny bit: “A good person leaves an inheritance to his children&#39;s children. We&#39;re leaving them with the rent.”</description>
+  </item>
+  <item>
+    <title>The Michael Knowles Show: Bible Conspiracies, Aliens &amp; REAL Comments: Knowles &amp; Alberino | Off the Clock</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-12/</link>
+    <guid isPermaLink="false">funny:the-michael-knowles-show/20261212-bible-conspiracies-aliens-real-comments-knowles-alberino-off</guid>
+    <pubDate>Sat, 12 Dec 2026 17:13:31 +0000</pubDate>
+    <description>6 funny bits: “Are we close to the apocalypse? And will AI kill us? That one&#39;s a little bit more. I like that question. Yes. How much time do we have for the answer&#39;s yes? See you next time, folks.”</description>
+  </item>
   <item>
     <title>The White House: President Trump and the First Lady Host the Congressional Ball</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-11/</link>
@@ -341,20 +355,6 @@
     <guid isPermaLink="false">funny:the-white-house/20261127-president-trump-and-the-first-lady-participate-in-holiday</guid>
     <pubDate>Fri, 27 Nov 2026 10:12:23 +0000</pubDate>
     <description>3 funny bits: “we won the war in Venezuela in one day to be exact about 48 minutes if you want to know the exact time but we say one day just to be nice.”</description>
-  </item>
-  <item>
-    <title>The Michael Knowles Show: Knowles &amp; Walsh REACT To Painful Anti-White TikToks</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-27/</link>
-    <guid isPermaLink="false">funny:the-michael-knowles-show/20261127-knowles-walsh-react-to-painful-anti-white-tiktoks</guid>
-    <pubDate>Fri, 27 Nov 2026 22:28:38 +0000</pubDate>
-    <description>2 funny bits: “The pessimist says things can&#39;t get any worse. The optimist says, Oh, yes, they can.”</description>
-  </item>
-  <item>
-    <title>The Andrew Klavan Show: Klavan Guesses Plot Points From His Own Cameron Winter Novels</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-27/</link>
-    <guid isPermaLink="false">funny:the-andrew-klavan-show/20261127-klavan-guesses-plot-points-from-his-own-cameron-winter</guid>
-    <pubDate>Fri, 27 Nov 2026 22:27:48 +0000</pubDate>
-    <description>5 funny bits: “People say it&#39;s always darkest before the dawn. In my experience, it&#39;s always darkest just before it goes pitch black, which is why I&#39;m here to cheer you up.”</description>
   </item>
 </channel>
 </rss>
