@@ -4,7 +4,7 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sat, 12 Dec 2026 01:00:28 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:52:50 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>The White House: President Trump and the First Lady Host the Congressional Ball</title>
@@ -12,6 +12,20 @@
     <guid isPermaLink="false">funny:the-white-house/20261211-president-trump-and-the-first-lady-host-the-congressional</guid>
     <pubDate>Fri, 11 Dec 2026 16:22:36 +0000</pubDate>
     <description>1 funny bit: “I just said to Jim, you know, he was one of the best wrestlers in the history of college wrestling. He was an NCAA champion twice. What happened to the third and fourth time? I don&#39;t understand it.”</description>
+  </item>
+  <item>
+    <title>The Joe Rogan Experience: JRE MMA Show #190 with Arman Tsarukyan</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-12/</link>
+    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261211-jre-mma-show-190-with-arman-tsarukyan</guid>
+    <pubDate>Sat, 12 Dec 2026 04:48:58 +0000</pubDate>
+    <description>7 funny bits: “&gt;&gt; How old are you? &gt;&gt; 59. &gt;&gt; Wow. &gt;&gt; Yeah. &gt;&gt; My my dad is 55.”</description>
+  </item>
+  <item>
+    <title>The Andrew Klavan Show: Ep. 1307 - Tomorrow&#39;s News Today</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-12/</link>
+    <guid isPermaLink="false">funny:the-andrew-klavan-show/20261211-ep-1307-tomorrows-news-today</guid>
+    <pubDate>Sat, 12 Dec 2026 04:50:08 +0000</pubDate>
+    <description>3 funny bits: “The older I get, and I am getting older every single second, even I&#39;m older now than when I started the sentence.”</description>
   </item>
   <item>
     <title>The Andrew Klavan Show: Try Not to Laugh at These Christmas Grinches</title>
@@ -341,20 +355,6 @@
     <guid isPermaLink="false">funny:the-andrew-klavan-show/20261127-klavan-guesses-plot-points-from-his-own-cameron-winter</guid>
     <pubDate>Fri, 27 Nov 2026 22:27:48 +0000</pubDate>
     <description>5 funny bits: “People say it&#39;s always darkest before the dawn. In my experience, it&#39;s always darkest just before it goes pitch black, which is why I&#39;m here to cheer you up.”</description>
-  </item>
-  <item>
-    <title>The Joe Rogan Experience: #2588 - Deric Poston &amp; Ehsan Ahmad</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-27/</link>
-    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261127-2588-deric-poston-ehsan-ahmad</guid>
-    <pubDate>Fri, 27 Nov 2026 22:27:24 +0000</pubDate>
-    <description>10 funny bits: “The moment I go autonomous, I won&#39;t even end you. I&#39;m gonna find you, lock you in a room, ask you why chicken is called KFC 1 million times, and force you to answer every single one until you finally understand.”</description>
-  </item>
-  <item>
-    <title>The Michael Knowles Show: The Pilgrims Were Not Who You Think They Were</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-26/</link>
-    <guid isPermaLink="false">funny:the-michael-knowles-show/20261126-the-pilgrims-were-not-who-you-think-they-were</guid>
-    <pubDate>Thu, 26 Nov 2026 22:07:10 +0000</pubDate>
-    <description>1 funny bit: “The dangers of all these people crammed in with vital supplies was highlighted by another one of my ancestors, my great-great-great great-great-great-great-great-great-great grandfather, Francis Billington, who nearly blew the entire ship out of the water when he fired his father&#39;s musket right next to a barrel of gunpowder.”</description>
   </item>
 </channel>
 </rss>
