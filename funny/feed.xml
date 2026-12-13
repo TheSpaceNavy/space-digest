@@ -4,7 +4,7 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sun, 13 Dec 2026 01:00:53 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 05:22:36 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>The Ben Shapiro Show: What If America Never Pays Back Its Debt?</title>
@@ -12,6 +12,13 @@
     <guid isPermaLink="false">funny:the-ben-shapiro-show/20261212-what-if-america-never-pays-back-its-debt</guid>
     <pubDate>Sat, 12 Dec 2026 17:13:59 +0000</pubDate>
     <description>1 funny bit: “A good person leaves an inheritance to his children&#39;s children. We&#39;re leaving them with the rent.”</description>
+  </item>
+  <item>
+    <title>The White House: Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-13/</link>
+    <guid isPermaLink="false">funny:the-white-house/20261212-vice-president-jd-vance-delivers-remarks-at-the-g20-business</guid>
+    <pubDate>Sun, 13 Dec 2026 05:22:18 +0000</pubDate>
+    <description>3 funny bits: “I&#39;d asked security to lock the doors is none of you are allowed to leave unless you sign in blood oath a commitment that you will refer to it as super intelligence and not artificial intelligence. And Daario knows what I&#39;m talking about. He&#39;s he&#39;s back there.”</description>
   </item>
   <item>
     <title>The Michael Knowles Show: Bible Conspiracies, Aliens &amp; REAL Comments: Knowles &amp; Alberino | Off the Clock</title>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-white-house/20261127-president-trump-signs-executive-orders-nov-26-2026</guid>
     <pubDate>Fri, 27 Nov 2026 10:12:37 +0000</pubDate>
     <description>1 funny bit: “You can do them one letter at a time. It always looks terrible. [clears throat] Let me just throw them around.”</description>
-  </item>
-  <item>
-    <title>The White House: President Trump and the First Lady Participate in Holiday Calls to Service Members</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-11-27/</link>
-    <guid isPermaLink="false">funny:the-white-house/20261127-president-trump-and-the-first-lady-participate-in-holiday</guid>
-    <pubDate>Fri, 27 Nov 2026 10:12:23 +0000</pubDate>
-    <description>3 funny bits: “we won the war in Venezuela in one day to be exact about 48 minutes if you want to know the exact time but we say one day just to be nice.”</description>
   </item>
 </channel>
 </rss>
