@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:33:09 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Needs a New Capital Playbook | Alan Waxman</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261215-ai-needs-a-new-capital-playbook-alan-waxman/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261215-ai-needs-a-new-capital-playbook-alan-waxman/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:26:35 +0000</pubDate>
+      <description>AI is forcing companies to rethink how they raise money, price products, and survive expensive infrastructure bets.</description>
+    </item>
+    <item>
+      <title>#2596 - William Shatner</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261215-2596-william-shatner/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261215-2596-william-shatner/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:28:06 +0000</pubDate>
+      <description>Spaceflight, AI, wolves, vaccines, and war all lead to one bleak idea: humanity has solutions but lacks the will to use them.</description>
+    </item>
     <item>
       <title>The New Theory of the Game | Reid Hoffman on Building in the AI Era</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261214-the-new-theory-of-the-game-reid-hoffman-on-building-in-the/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261130-what-actually-makes-a-startup-defensible-andrey-fradkin/</guid>
       <pubDate>Mon, 30 Nov 2026 23:17:48 +0000</pubDate>
       <description>Network effects do not automatically defend a startup; sometimes more users make the product worse.</description>
-    </item>
-    <item>
-      <title>Top Neuroscientist: My Dead Husband Appeared At My Bedside [EMOTIONAL]</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261130-top-neuroscientist-my-dead-husband-appeared-at-my-bedside/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261130-top-neuroscientist-my-dead-husband-appeared-at-my-bedside/</guid>
-      <pubDate>Mon, 30 Nov 2026 23:18:44 +0000</pubDate>
-      <description>A psychiatrist’s grief becomes a case for messages from the dead, strange signs, and senses science may have overlooked.</description>
-    </item>
-    <item>
-      <title>The Hidden Story Behind Christmas | An Advent Journey</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261130-the-hidden-story-behind-christmas-an-advent-journey/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261130-the-hidden-story-behind-christmas-an-advent-journey/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:26:12 +0000</pubDate>
-      <description>Christmas begins not in Bethlehem, but in a promise made immediately after humanity’s first fall.</description>
     </item>
   </channel>
 </rss>
