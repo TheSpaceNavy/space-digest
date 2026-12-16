@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Wed, 16 Dec 2026 13:00:28 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 19:00:27 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Joe Rogan Experience: #2597 - Timothy Alberino</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-16/</link>
+    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261216-2597-timothy-alberino</guid>
+    <pubDate>Wed, 16 Dec 2026 18:59:30 +0000</pubDate>
+    <description>10 funny bits: “I thought I saw a wolf for like a half a second and it was a squirrel. &gt;&gt; Well, why did I why did I think it was a wolf? &gt;&gt; Really big squirrel.”</description>
+  </item>
   <item>
     <title>The White House: President Trump and the First Lady Participate in a G20 Banquet Dinner</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-15/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-matt-walsh-show/20261201-ep-1882-the-new-york-times-accidentally-makes-the-case-for</guid>
     <pubDate>Tue, 01 Dec 2026 23:58:08 +0000</pubDate>
     <description>5 funny bits: “I don&#39;t buy a lot of candy for myself because I&#39;m an adult man, which means that I wait until my kids collect 40 pounds of candy on Halloween and I spend the next three weeks raiding their stashes like a like a mature grown-up, right?”</description>
-  </item>
-  <item>
-    <title>The Joe Rogan Experience: #2589 - Bobby Lee</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-01/</link>
-    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261201-2589-bobby-lee</guid>
-    <pubDate>Tue, 01 Dec 2026 23:56:52 +0000</pubDate>
-    <description>5 funny bits: “He gave his dog a quincinera. Remember that? He spent like $700,000 on the dog. Oh, wow. Well that&#39;s a little ridiculous. Yeah, yeah. That&#39;s what don&#39;t let people online find out.”</description>
   </item>
 </channel>
 </rss>

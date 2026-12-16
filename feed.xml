@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:00:25 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Big Ideas Shaping 2027</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261216-the-big-ideas-shaping-2027/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261216-the-big-ideas-shaping-2027/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:55:48 +0000</pubDate>
+      <description>AI’s next leap may come when it leaves the screen and starts building, experimenting, healing, and defending in the real world.</description>
+    </item>
+    <item>
+      <title>#2597 - Timothy Alberino</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261216-2597-timothy-alberino/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261216-2597-timothy-alberino/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:57:04 +0000</pubDate>
+      <description>The episode argues that UFO stories may point to secret human operations, nonhuman beings, and a coming religious crisis.</description>
+    </item>
     <item>
       <title>The Next Big Shift in How We Use AI</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261215-the-next-big-shift-in-how-we-use-ai/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261201-what-happens-when-making-the-game-becomes-the-game-spawn/</guid>
       <pubDate>Tue, 01 Dec 2026 11:26:45 +0000</pubDate>
       <description>AI may not just make games faster—it may turn making the game into the game.</description>
-    </item>
-    <item>
-      <title>OpenAI Says the Future Must Stay in Human Hands</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261201-openai-says-the-future-must-stay-in-human-hands/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261201-openai-says-the-future-must-stay-in-human-hands/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:54:20 +0000</pubDate>
-      <description>AI leaders now agree humans should stay in control, but they have not agreed on what that means.</description>
-    </item>
-    <item>
-      <title>#2589 - Bobby Lee</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261201-2589-bobby-lee/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261201-2589-bobby-lee/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:55:16 +0000</pubDate>
-      <description>Loneliness, weak institutions, and cheap goods all carry hidden costs that society keeps ignoring.</description>
     </item>
   </channel>
 </rss>
