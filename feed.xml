@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:50:06 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Next Big Shift in How We Use AI</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261215-the-next-big-shift-in-how-we-use-ai/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261215-the-next-big-shift-in-how-we-use-ai/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:47:29 +0000</pubDate>
+      <description>AI may be shifting from tools we operate to agents we direct—and Skydive shows what that could feel like.</description>
+    </item>
     <item>
       <title>AI Needs a New Capital Playbook | Alan Waxman</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261215-ai-needs-a-new-capital-playbook-alan-waxman/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261201-2589-bobby-lee/</guid>
       <pubDate>Tue, 01 Dec 2026 23:55:16 +0000</pubDate>
       <description>Loneliness, weak institutions, and cheap goods all carry hidden costs that society keeps ignoring.</description>
-    </item>
-    <item>
-      <title>What Actually Makes a Startup Defensible? | Andrey Fradkin</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261130-what-actually-makes-a-startup-defensible-andrey-fradkin/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261130-what-actually-makes-a-startup-defensible-andrey-fradkin/</guid>
-      <pubDate>Mon, 30 Nov 2026 23:17:48 +0000</pubDate>
-      <description>Network effects do not automatically defend a startup; sometimes more users make the product worse.</description>
     </item>
   </channel>
 </rss>
