@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Wed, 16 Dec 2026 19:00:27 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 19:01:32 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Michael Knowles Show: Ep. 2124 - Transgender Aslan Revealed In Netflix&#39;s New Narnia Trailer</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-16/</link>
+    <guid isPermaLink="false">funny:the-michael-knowles-show/20261216-ep-2124-transgender-aslan-revealed-in-netflixs-new-narnia</guid>
+    <pubDate>Wed, 16 Dec 2026 19:00:45 +0000</pubDate>
+    <description>1 funny bit: “where do you take someone who has been injured in a peekaboo accident? The ICU. Excellent. Excellent pun. I like that. It&#39;s one of my favorite ones we&#39;ve read in weeks.”</description>
+  </item>
   <item>
     <title>The Joe Rogan Experience: #2597 - Timothy Alberino</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-16/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-michael-knowles-show/20261201-ep-2113-the-washington-post-praises-cross-dressing-afghan</guid>
     <pubDate>Tue, 01 Dec 2026 23:58:41 +0000</pubDate>
     <description>1 funny bit: “You say, What do you need? He says, nothing. That&#39;s very helpful. Now you&#39;re standing in a store considering a decorative globe for a man who&#39;s never expressed any interest in geography.”</description>
-  </item>
-  <item>
-    <title>The Matt Walsh Show: Ep. 1882 - The New York Times Accidentally Makes the Case for Abolishing Food Stamps</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-01/</link>
-    <guid isPermaLink="false">funny:the-matt-walsh-show/20261201-ep-1882-the-new-york-times-accidentally-makes-the-case-for</guid>
-    <pubDate>Tue, 01 Dec 2026 23:58:08 +0000</pubDate>
-    <description>5 funny bits: “I don&#39;t buy a lot of candy for myself because I&#39;m an adult man, which means that I wait until my kids collect 40 pounds of candy on Halloween and I spend the next three weeks raiding their stashes like a like a mature grown-up, right?”</description>
   </item>
 </channel>
 </rss>
