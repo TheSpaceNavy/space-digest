@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Thursday 17 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-ai-daily-brief-artificial">The AI Daily Brief <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-ai-daily-brief-artificial" data-title="the two great fears driving the ai debate"
+         data-released="2026-12-16" data-done="2026-12-17T01:18">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-ai-daily-brief-artificial/20261216-the-two-great-fears-driving-the-ai-debate/">The Two Great Fears Driving the AI Debate</a></h2>
+  <p class="meta">The AI Daily Brief · 16 December 2026 · 30 min<span class="done"> · written up 17 December at 01:18</span></p>
+  <p class="hook">The AI debate is shifting from fear of rogue machines to fear of who controls them.</p>
+  <ul class="points">
+<li>Leaders at the G20 are predicting an AI catastrophe within months, despite little agreement on what would cause it. <span class="at">4:57</span></li><li>A post calling for a mass-casualty AI incident to force action was later withdrawn by its author, who said he had confused wanting information with wanting violence. <span class="at">7:10</span></li><li>Canada proposed a global “Technology Stability Board” to coordinate AI safety, but the US rejected handing control to an international body. <span class="at">9:26</span></li><li>Critics warn that policies meant to prevent AI disasters—such as merging labs, requiring user identity checks, or banning open models—could concentrate power and enable authoritarian control. <span class="at">11:22</span></li><li>A proposed US law would require people to identify themselves before uploading or downloading powerful open AI models, raising free-speech concerns. <span class="at">19:55</span></li><li>OpenAI proposed a US regulator for frontier AI, while saying it will not pursue full self-improvement that removes humans from the loop. <span class="at">26:37</span></li>  </ul>
+<blockquote><p>“Has a tyranny ever been imposed dressed in any fashion but safety?” Eric Voorhees [12:29]</p></blockquote><p class="for">Worth your time if you want to understand why AI safety and political freedom are becoming one argument.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>“I predict that within the next six months we will get an AI catastrophe in one form or another.”
+<span class="at">— Alexander Staub</span><span class="at">4:57</span><span class="why">Most people expect AI warnings to be less specific and less immediate.</span>      </li>
+      <li>“I cannot avoid the moral elephant in the room. This post basically proposes to trade lives.”
+<span class="at">— Philip Harker</span><span class="at">6:33</span><span class="why">Calls for an AI disaster are usually framed as warnings, not deliberate trade-offs.</span>      </li>
+      <li>OpenAI proposed a federal agency modeled on the FDA to regulate frontier AI.
+<span class="at">25:31</span><span class="why">The leading AI lab is asking for a powerful government regulator over its own industry.</span>      </li>
+      <li>“Our goal is to preserve researchers&#39; ability to follow the research,” even when that slows progress.
+<span class="at">26:37</span><span class="why">AI companies are usually expected to treat faster capability gains as the goal.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-16/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
