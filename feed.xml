@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:00:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:35:15 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Venture Is Still Undersized | StepStone’s Brian Borton</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261217-why-venture-is-still-undersized-stepstones-brian-borton/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261217-why-venture-is-still-undersized-stepstones-brian-borton/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:29:41 +0000</pubDate>
+      <description>Venture works less like picking winners and more like owning enough of the few companies that reshape entire markets.</description>
+    </item>
+    <item>
+      <title>#2598 - Dave Smith</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261217-2598-dave-smith/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261217-2598-dave-smith/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:30:57 +0000</pubDate>
+      <description>The conversation argues that censorship, bad wars, and government spending often make the problems they claim to solve worse.</description>
+    </item>
     <item>
       <title>The Two Great Fears Driving the AI Debate</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261216-the-two-great-fears-driving-the-ai-debate/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261202-is-ai-breaking-cryptography-what-the-latest-results-actually/</guid>
       <pubDate>Thu, 03 Dec 2026 12:27:31 +0000</pubDate>
       <description>A headline-grabbing AI attack may be real mathematics—but still nowhere near a real-world break.</description>
-    </item>
-    <item>
-      <title>Bezos Is Back With America’s Best Open AI Model</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261202-bezos-is-back-with-americas-best-open-ai-model/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261202-bezos-is-back-with-americas-best-open-ai-model/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:26:47 +0000</pubDate>
-      <description>Amazon’s surprise trillion-parameter model may matter less for brilliance than for making AI cheaper, private, and interchangeable.</description>
-    </item>
-    <item>
-      <title>#2590 - Helen Andrews</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261202-2590-helen-andrews/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261202-2590-helen-andrews/</guid>
-      <pubDate>Thu, 03 Dec 2026 00:18:56 +0000</pubDate>
-      <description>The episode argues that feminized institutions trade blunt conflict and risk-taking for safety, sympathy, and political conformity.</description>
     </item>
   </channel>
 </rss>
