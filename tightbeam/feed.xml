@@ -4,8 +4,15 @@
   <title>Space Digest — Tightbeam</title>
   <link>https://thespacenavy.github.io/space-digest/tightbeam/</link>
   <description>A narrow beam on each person and subject worth following.</description>
-  <lastBuildDate>Thu, 17 Dec 2026 13:00:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:00:44 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/tightbeam/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Peter Diamandis · Your Next Career Starts at 65 Years Old</title>
+    <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-12-17-your-next-career-starts-at-65-years-old/</link>
+    <guid isPermaLink="false">tightbeam:diamandis/2026-12-17-your-next-career-starts-at-65-years-old</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:17 +0000</pubDate>
+    <description>Better health and sharper minds could make 65 the beginning of a new life chapter, not retirement.</description>
+  </item>
   <item>
     <title>Peter Diamandis · Living Through the Singularity</title>
     <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-12-07-living-through-the-singularity/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">tightbeam:elonmusk/2026-10-13</guid>
     <pubDate>Wed, 14 Oct 2026 00:15:43 +0000</pubDate>
     <description>Elon Musk focused mainly on Grok, AI infrastructure, SpaceX, and Tesla safety.</description>
-  </item>
-  <item>
-    <title>Elon Musk · 12 October 2026</title>
-    <link>https://thespacenavy.github.io/space-digest/tightbeam/elonmusk/2026-10-12/</link>
-    <guid isPermaLink="false">tightbeam:elonmusk/2026-10-12</guid>
-    <pubDate>Mon, 12 Oct 2026 12:00:36 +0000</pubDate>
-    <description>Elon Musk highlighted Grok shopping, Cybercab growth, chip design, and personal updates.</description>
   </item>
 </channel>
 </rss>
