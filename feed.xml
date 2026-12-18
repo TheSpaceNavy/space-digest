@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:47:58 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Why Venture Is Still Undersized | StepStone’s Brian Borton</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261217-why-venture-is-still-undersized-stepstones-brian-borton/</guid>
       <pubDate>Thu, 17 Dec 2026 19:29:41 +0000</pubDate>
       <description>Venture works less like picking winners and more like owning enough of the few companies that reshape entire markets.</description>
+    </item>
+    <item>
+      <title>Why Protestantism Fails | Fr. Cajetan Cuddy, O.P. | Last Call Ep. 45</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261217-why-protestantism-fails-fr-cajetan-cuddy-o-p-last-call-ep-45/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261217-why-protestantism-fails-fr-cajetan-cuddy-o-p-last-call-ep-45/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:45:25 +0000</pubDate>
+      <description>The episode argues that faith alone is too small a picture of salvation: Christianity is a living union with Jesus.</description>
+    </item>
+    <item>
+      <title>Why AI Job Anxiety Is So High When Unemployment Is So Low</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261217-why-ai-job-anxiety-is-so-high-when-unemployment-is-so-low/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261217-why-ai-job-anxiety-is-so-high-when-unemployment-is-so-low/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:45:38 +0000</pubDate>
+      <description>AI may not be causing mass unemployment yet, but it is quietly changing hiring, workloads, and workers’ sense of security.</description>
     </item>
     <item>
       <title>#2598 - Dave Smith</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261203-362-chase-rice-country-star-opens-up-about-the-childhood/</guid>
       <pubDate>Fri, 04 Dec 2026 00:53:58 +0000</pubDate>
       <description>Childhood abuse, grief, fame, and addiction shaped a country star who finally stopped chasing approval.</description>
-    </item>
-    <item>
-      <title>#2591 - Derek, More Plates More Dates</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261203-2591-derek-more-plates-more-dates/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261203-2591-derek-more-plates-more-dates/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:55:15 +0000</pubDate>
-      <description>The conversation challenges easy health fixes while revealing how drugs, AI, gaming, and business incentives can quietly reshape behavior.</description>
-    </item>
-    <item>
-      <title>Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261202-is-ai-breaking-cryptography-what-the-latest-results-actually/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261202-is-ai-breaking-cryptography-what-the-latest-results-actually/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:27:31 +0000</pubDate>
-      <description>A headline-grabbing AI attack may be real mathematics—but still nowhere near a real-world break.</description>
     </item>
   </channel>
 </rss>
