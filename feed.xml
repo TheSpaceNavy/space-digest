@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:17:45 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>The Musical Instrument That Calls In ALIENS: The Real Close Encounters!</title>
@@ -20,6 +20,13 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261218-the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz/</guid>
       <pubDate>Fri, 18 Dec 2026 19:58:28 +0000</pubDate>
       <description>AI’s buildout is less about picking winners than financing the enormous infrastructure every winner will need.</description>
+    </item>
+    <item>
+      <title>AI Is Moving Faster Than Science Can Keep Up</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261218-ai-is-moving-faster-than-science-can-keep-up/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261218-ai-is-moving-faster-than-science-can-keep-up/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:15:54 +0000</pubDate>
+      <description>AI can generate millions of scientific ideas, but turning even one into a useful drug remains painfully slow.</description>
     </item>
     <item>
       <title>#2599 - Lucy Biggers</title>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261204-2592-taylor-mcmahon/</guid>
       <pubDate>Sat, 05 Dec 2026 01:30:53 +0000</pubDate>
       <description>The episode argues that governments, intelligence agencies, and wealthy elites repeatedly explored the occult and psychic phenomena more seriously than the public knew.</description>
-    </item>
-    <item>
-      <title>Why OpenAI and Anthropic Must Release Their Secret Models</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261203-why-openai-and-anthropic-must-release-their-secret-models/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261203-why-openai-and-anthropic-must-release-their-secret-models/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:51:58 +0000</pubDate>
-      <description>The episode argues that AI labs should release powerful models publicly before letting them build even stronger successors.</description>
     </item>
   </channel>
 </rss>

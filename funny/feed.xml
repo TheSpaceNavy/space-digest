@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 07:00:33 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 08:17:46 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Ben Shapiro Show: Gas Is Falling Fast. Here&#39;s Why</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-19/</link>
+    <guid isPermaLink="false">funny:the-ben-shapiro-show/20261218-gas-is-falling-fast-heres-why</guid>
+    <pubDate>Sat, 19 Dec 2026 08:16:15 +0000</pubDate>
+    <description>1 funny bit: “Who eats first? FICA, right? That is the Federal Insurance Collections Agency.”</description>
+  </item>
   <item>
     <title>The Michael Knowles Show: Ep. 2126 - Trump Vetoes the &#34;Epstein Transparency Act&#34; | Explained In 5 Mins</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-18/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-white-house/20261203-president-trump-signs-the-bipartisan-american-affordability</guid>
     <pubDate>Fri, 04 Dec 2026 13:04:10 +0000</pubDate>
     <description>2 funny bits: “I said, wait a minute, this is April Fool&#39;s Day, right? Because for years, for 18 years they&#39;ve been trying to get it done. And all of a sudden, it just happened.”</description>
-  </item>
-  <item>
-    <title>The Michael Knowles Show: Ep. 2115 - SCOTUS Makes The Dumbest Arguments For Banning AR-15s I&#39;ve Ever Heard</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-04/</link>
-    <guid isPermaLink="false">funny:the-michael-knowles-show/20261203-ep-2115-scotus-makes-the-dumbest-arguments-for-banning-ar</guid>
-    <pubDate>Fri, 04 Dec 2026 00:59:46 +0000</pubDate>
-    <description>2 funny bits: “It&#39;s not like it&#39;s a little ghost living in there with a white beard and a magical hat that says, like, woohoohoo, I&#39;m the soul, and you can&#39;t touch me, but I&#39;m the soul controlling this robot.”</description>
   </item>
 </channel>
 </rss>
