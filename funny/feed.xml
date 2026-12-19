@@ -4,8 +4,15 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 19:00:27 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 20:35:17 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Ben Shapiro Show: What Happens If China Wins The AI Race?</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-19/</link>
+    <guid isPermaLink="false">funny:the-ben-shapiro-show/20261219-what-happens-if-china-wins-the-ai-race</guid>
+    <pubDate>Sat, 19 Dec 2026 20:34:49 +0000</pubDate>
+    <description>2 funny bits: “When they first had contests, they would still give all the money to the people who lost the contest, which is the old companies.”</description>
+  </item>
   <item>
     <title>The Ben Shapiro Show: Gas Is Falling Fast. Here&#39;s Why</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2026-12-19/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-joe-rogan-experience/20261204-2592-taylor-mcmahon</guid>
     <pubDate>Sat, 05 Dec 2026 01:33:14 +0000</pubDate>
     <description>8 funny bits: “Um, that uh like there&#39;s this ancient story of this uh this monk that practices a city of levitation. And so he&#39;s working on this city of levitation for like 10 years. And then the Buddha comes into town and the monk wants to impress the Buddha and says, &#39;I practice the city of levitation and now I can walk on water.&#39; And the Buddha says, &#39;Yeah, but the ferry is only a nickel.&#39;”</description>
-  </item>
-  <item>
-    <title>The White House: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-04/</link>
-    <guid isPermaLink="false">funny:the-white-house/20261203-president-trump-signs-the-bipartisan-american-affordability</guid>
-    <pubDate>Fri, 04 Dec 2026 13:04:10 +0000</pubDate>
-    <description>2 funny bits: “I said, wait a minute, this is April Fool&#39;s Day, right? Because for years, for 18 years they&#39;ve been trying to get it done. And all of a sudden, it just happened.”</description>
   </item>
 </channel>
 </rss>

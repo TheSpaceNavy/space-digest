@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:35:15 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Martin Casado: Go Find the Frontier | Dialectic</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261219-martin-casado-go-find-the-frontier-dialectic/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261219-martin-casado-go-find-the-frontier-dialectic/</guid>
+      <pubDate>Sat, 19 Dec 2026 20:32:59 +0000</pubDate>
+      <description>The best AI opportunities may still be ahead because the technology has not settled into one winning business model.</description>
+    </item>
     <item>
       <title>The Musical Instrument That Calls In ALIENS: The Real Close Encounters!</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261218-the-musical-instrument-that-calls-in-aliens-the-real-close/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261204-the-missile-gap-building-the-arsenal-for-modern-warfare/</guid>
       <pubDate>Sat, 05 Dec 2026 01:29:38 +0000</pubDate>
       <description>Modern warfare may hinge less on a few perfect missiles than on producing thousands quickly and cheaply.</description>
-    </item>
-    <item>
-      <title>#2592 - Taylor McMahon</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261204-2592-taylor-mcmahon/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261204-2592-taylor-mcmahon/</guid>
-      <pubDate>Sat, 05 Dec 2026 01:30:53 +0000</pubDate>
-      <description>The episode argues that governments, intelligence agencies, and wealthy elites repeatedly explored the occult and psychic phenomena more seriously than the public knew.</description>
     </item>
   </channel>
 </rss>
