@@ -5,8 +5,29 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:01:02 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Musical Instrument That Calls In ALIENS: The Real Close Encounters!</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261218-the-musical-instrument-that-calls-in-aliens-the-real-close/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261218-the-musical-instrument-that-calls-in-aliens-the-real-close/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:59:24 +0000</pubDate>
+      <description>A hidden network may have linked alien contact claims, secret technology research, wealthy patrons, and a mysterious woman named Valerie Ransone.</description>
+    </item>
+    <item>
+      <title>The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261218-the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261218-the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:58:28 +0000</pubDate>
+      <description>AI’s buildout is less about picking winners than financing the enormous infrastructure every winner will need.</description>
+    </item>
+    <item>
+      <title>#2599 - Lucy Biggers</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261218-2599-lucy-biggers/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261218-2599-lucy-biggers/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:49 +0000</pubDate>
+      <description>A former climate activist says the movement’s certainty—and some of its strongest images—made her rethink everything.</description>
+    </item>
     <item>
       <title>Why Venture Is Still Undersized | StepStone’s Brian Borton</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261217-why-venture-is-still-undersized-stepstones-brian-borton/</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261203-why-openai-and-anthropic-must-release-their-secret-models/</guid>
       <pubDate>Fri, 04 Dec 2026 00:51:58 +0000</pubDate>
       <description>The episode argues that AI labs should release powerful models publicly before letting them build even stronger successors.</description>
-    </item>
-    <item>
-      <title>Why It Still Matters to Know What’s AI | Pangram’s Max Spero</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261203-why-it-still-matters-to-know-whats-ai-pangrams-max-spero/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261203-why-it-still-matters-to-know-whats-ai-pangrams-max-spero/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:52:30 +0000</pubDate>
-      <description>AI detection matters less for punishment than for knowing whose thoughts, work, and effort you are actually seeing.</description>
-    </item>
-    <item>
-      <title>5 Objections to Near-Death Experiences (Answered) | Last Call Ep. 43</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261203-5-objections-to-near-death-experiences-answered-last-call-ep/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261203-5-objections-to-near-death-experiences-answered-last-call-ep/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:51:22 +0000</pubDate>
-      <description>Near-death experiences may offer evidence of consciousness beyond the brain, including accurate details people could not see.</description>
-    </item>
-    <item>
-      <title>#362 Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261203-362-chase-rice-country-star-opens-up-about-the-childhood/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261203-362-chase-rice-country-star-opens-up-about-the-childhood/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:53:58 +0000</pubDate>
-      <description>Childhood abuse, grief, fame, and addiction shaped a country star who finally stopped chasing approval.</description>
     </item>
   </channel>
 </rss>
