@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:46:03 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261220-the-path-to-agi-runs-through-the-enterprise-openais-ronnie/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261220-the-path-to-agi-runs-through-the-enterprise-openais-ronnie/</guid>
+      <pubDate>Sun, 20 Dec 2026 20:45:09 +0000</pubDate>
+      <description>AI’s economic impact may depend less on smarter models than on whether organizations actually rebuild around them.</description>
+    </item>
+    <item>
+      <title>12 Ways Real People Are Using AI</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261220-12-ways-real-people-are-using-ai/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261220-12-ways-real-people-are-using-ai/</guid>
+      <pubDate>Sun, 20 Dec 2026 20:44:16 +0000</pubDate>
+      <description>AI is letting ordinary workers build powerful tools, but the hardest problems are still adoption, maintenance, and finding customers.</description>
+    </item>
     <item>
       <title>Martin Casado: Go Find the Frontier | Dialectic</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261219-martin-casado-go-find-the-frontier-dialectic/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261205-a-ufo-is-buried-under-the-house-behind-me-in-estonia/</guid>
       <pubDate>Sun, 06 Dec 2026 01:55:36 +0000</pubDate>
       <description>A buried Estonian object is said to have impossible metals, psychic defenses, and a history that may be mostly myth.</description>
-    </item>
-    <item>
-      <title>What the NSA’s Warning About AI and Encryption Actually Means</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261204-what-the-nsas-warning-about-ai-and-encryption-actually-means/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261204-what-the-nsas-warning-about-ai-and-encryption-actually-means/</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:05 +0000</pubDate>
-      <description>The NSA’s encryption warning sounds like a crisis, but the bigger story is how slowly institutions are preparing.</description>
-    </item>
-    <item>
-      <title>The Missile Gap: Building the Arsenal for Modern Warfare</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261204-the-missile-gap-building-the-arsenal-for-modern-warfare/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261204-the-missile-gap-building-the-arsenal-for-modern-warfare/</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:38 +0000</pubDate>
-      <description>Modern warfare may hinge less on a few perfect missiles than on producing thousands quickly and cheaply.</description>
     </item>
   </channel>
 </rss>
