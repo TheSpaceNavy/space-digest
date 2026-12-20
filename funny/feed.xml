@@ -4,7 +4,7 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sun, 20 Dec 2026 07:00:32 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:37:39 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>The Ben Shapiro Show: What Happens If China Wins The AI Race?</title>
@@ -12,6 +12,13 @@
     <guid isPermaLink="false">funny:the-ben-shapiro-show/20261219-what-happens-if-china-wins-the-ai-race</guid>
     <pubDate>Sat, 19 Dec 2026 20:34:49 +0000</pubDate>
     <description>2 funny bits: “When they first had contests, they would still give all the money to the people who lost the contest, which is the old companies.”</description>
+  </item>
+  <item>
+    <title>The White House: Vice President JD Vance Delivers Remarks in Phoenix, AZ</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-20/</link>
+    <guid isPermaLink="false">funny:the-white-house/20261219-vice-president-jd-vance-delivers-remarks-in-phoenix-az</guid>
+    <pubDate>Sun, 20 Dec 2026 08:37:11 +0000</pubDate>
+    <description>2 funny bits: “Thanks to that mammal, things worked out for me.”</description>
   </item>
   <item>
     <title>The Ben Shapiro Show: Gas Is Falling Fast. Here&#39;s Why</title>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">funny:the-andrew-klavan-show/20261204-ep-1306-do-young-people-want-to-be-free</guid>
     <pubDate>Sat, 05 Dec 2026 01:34:26 +0000</pubDate>
     <description>6 funny bits: “And Michael King came in and started speaking my dialogue. And the only thing that went through my my mind was, why did I waste my time doing all this character study? It&#39;s Michael Kane.”</description>
-  </item>
-  <item>
-    <title>The Joe Rogan Experience: #2592 - Taylor McMahon</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-05/</link>
-    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261204-2592-taylor-mcmahon</guid>
-    <pubDate>Sat, 05 Dec 2026 01:33:14 +0000</pubDate>
-    <description>8 funny bits: “Um, that uh like there&#39;s this ancient story of this uh this monk that practices a city of levitation. And so he&#39;s working on this city of levitation for like 10 years. And then the Buddha comes into town and the monk wants to impress the Buddha and says, &#39;I practice the city of levitation and now I can walk on water.&#39; And the Buddha says, &#39;Yeah, but the ferry is only a nickel.&#39;”</description>
   </item>
 </channel>
 </rss>
