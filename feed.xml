@@ -5,8 +5,29 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:39:59 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Greatest UFC Fighter Reveals ALIEN Contact Protocol</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261222-greatest-ufc-fighter-reveals-alien-contact-protocol/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261222-greatest-ufc-fighter-reveals-alien-contact-protocol/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:28:27 +0000</pubDate>
+      <description>A UFC legend says alien encounters may be real—but admits he hopes the explanation is that he is crazy.</description>
+    </item>
+    <item>
+      <title>Gemini Is at the Frontier. Now Comes the Product Race.</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261222-gemini-is-at-the-frontier-now-comes-the-product-race/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261222-gemini-is-at-the-frontier-now-comes-the-product-race/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:27:11 +0000</pubDate>
+      <description>The frontier-model race is shifting from smarter chatbots to agents that earn trust, manage context, and get useful work done.</description>
+    </item>
+    <item>
+      <title>#2600 - Matt McCusker</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261222-2600-matt-mccusker/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261222-2600-matt-mccusker/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:30:12 +0000</pubDate>
+      <description>Ancient ice pits, self-healing concrete, and a vanished lake show that old ideas can still surprise modern experts.</description>
+    </item>
     <item>
       <title>Why Anthropic Won&#39;t Let You Use Its Most Powerful Claude</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261221-why-anthropic-wont-let-you-use-its-most-powerful-claude/</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-he-resisted-the-soviets-now-he-warns-the-west-cardinal/</guid>
       <pubDate>Tue, 08 Dec 2026 02:40:19 +0000</pubDate>
       <description>Under Soviet rule, a priest turned prison bread, memory, and courage into tools of resistance.</description>
-    </item>
-    <item>
-      <title>Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261207-databricks-ceo-ali-ghodsi-ai-kind-of-manages-me/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261207-databricks-ceo-ali-ghodsi-ai-kind-of-manages-me/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:19:56 +0000</pubDate>
-      <description>AI may soon run the company—and its executives may mainly manage the machines.</description>
-    </item>
-    <item>
-      <title>AI Reignites the Fight Over Who Controls Encryption</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261207-ai-reignites-the-fight-over-who-controls-encryption/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261207-ai-reignites-the-fight-over-who-controls-encryption/</guid>
-      <pubDate>Tue, 08 Dec 2026 02:40:30 +0000</pubDate>
-      <description>AI may not have broken encryption, but it has revived the old fight over who gets to control it.</description>
-    </item>
-    <item>
-      <title>#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261207-363-johnny-chang-wah-ching-gang-member-on-13-years-in-prison/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261207-363-johnny-chang-wah-ching-gang-member-on-13-years-in-prison/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:21:33 +0000</pubDate>
-      <description>A childhood recruited into violence eventually became a prison preacher convinced that trauma, not evil, drives many criminals.</description>
     </item>
   </channel>
 </rss>
