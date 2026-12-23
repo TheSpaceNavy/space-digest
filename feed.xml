@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:03:34 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261223-replay-neal-stephenson-on-the-metaverse-ai-and-what-comes/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261223-replay-neal-stephenson-on-the-metaverse-ai-and-what-comes/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:55:12 +0000</pubDate>
+      <description>The metaverse may grow from shared games and ordinary screens, not goggles or one central company.</description>
+    </item>
+    <item>
+      <title>JRE MMA Show #191 - Protect Ya Neck</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261223-jre-mma-show-191-protect-ya-neck/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261223-jre-mma-show-191-protect-ya-neck/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:56:55 +0000</pubDate>
+      <description>MMA rewards people who can turn pain, fear, and strange injuries into advantages—but sometimes judges punish them for surviving smartly.</description>
+    </item>
     <item>
       <title>Claude Opus 5.6: Everything You Need to Know</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-claude-opus-5-6-everything-you-need-to-know/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</guid>
       <pubDate>Tue, 08 Dec 2026 14:46:05 +0000</pubDate>
       <description>AI could make filmmaking far cheaper and more open—but only if Hollywood and tech fix trust first.</description>
-    </item>
-    <item>
-      <title>#2593 - Dave Stewart</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261208-2593-dave-stewart/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261208-2593-dave-stewart/</guid>
-      <pubDate>Wed, 09 Dec 2026 03:02:23 +0000</pubDate>
-      <description>Eurythmics’ biggest hit survived rejection, bad surgery, and a radio accident before changing pop music.</description>
-    </item>
-    <item>
-      <title>The New Moses is Born (Fraddvent Episode Preview)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-the-new-moses-is-born-fraddvent-episode-preview/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-the-new-moses-is-born-fraddvent-episode-preview/</guid>
-      <pubDate>Tue, 08 Dec 2026 02:43:02 +0000</pubDate>
-      <description>Christmas is not a tidy nativity story but the beginning of Jesus’ mission as a new Moses.</description>
     </item>
   </channel>
 </rss>
