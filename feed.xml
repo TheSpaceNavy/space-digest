@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:44:19 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Opus 5.6: Everything You Need to Know</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-claude-opus-5-6-everything-you-need-to-know/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-claude-opus-5-6-everything-you-need-to-know/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:43:03 +0000</pubDate>
+      <description>Claude Opus 5.6 may lead every benchmark, but its strongest new feature could also be its biggest weakness: deciding what you may do.</description>
+    </item>
     <item>
       <title>Greatest UFC Fighter Reveals ALIEN Contact Protocol</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261222-greatest-ufc-fighter-reveals-alien-contact-protocol/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-the-new-moses-is-born-fraddvent-episode-preview/</guid>
       <pubDate>Tue, 08 Dec 2026 02:43:02 +0000</pubDate>
       <description>Christmas is not a tidy nativity story but the beginning of Jesus’ mission as a new Moses.</description>
-    </item>
-    <item>
-      <title>He Resisted the Soviets. Now He Warns the West (Cardinal Sigitas Tamkevičius) | Ep. 608</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-he-resisted-the-soviets-now-he-warns-the-west-cardinal/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261207-he-resisted-the-soviets-now-he-warns-the-west-cardinal/</guid>
-      <pubDate>Tue, 08 Dec 2026 02:40:19 +0000</pubDate>
-      <description>Under Soviet rule, a priest turned prison bread, memory, and courage into tools of resistance.</description>
     </item>
   </channel>
 </rss>

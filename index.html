@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Wednesday 23 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-ai-daily-brief-artificial">The AI Daily Brief <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-ai-daily-brief-artificial" data-title="claude opus 5.6: everything you need to know"
+         data-released="2026-12-23" data-done="2026-12-23T03:43">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-ai-daily-brief-artificial/20261223-claude-opus-5-6-everything-you-need-to-know/">Claude Opus 5.6: Everything You Need to Know</a></h2>
+  <p class="meta">The AI Daily Brief · 23 December 2026 · 26 min<span class="done"> · written up 23 December at 03:43</span></p>
+  <p class="hook">Claude Opus 5.6 may lead every benchmark, but its strongest new feature could also be its biggest weakness: deciding what you may do.</p>
+  <ul class="points">
+<li>Opus 5.6 leads major benchmarks, though Gemini 4 Neon still wins on general knowledge work. <span class="at">2:39</span></li><li>The model is cheaper at high effort than rivals, but Blender tests took nearly three times longer. <span class="at">3:50</span></li><li>Early testers praised its ability to build complete software and games, while criticizing its taste, ambition, and tendency to ask permission. <span class="at">7:44</span></li><li>The model writes clearly but often feels lifeless, making it better at critiquing creative work than producing it. <span class="at">14:21</span></li><li>Anthropic advises starting fresh with memory, avoiding maximum effort, setting deadlines, and giving the whole task upfront. <span class="at">19:40</span></li><li>Broad safety rules blocked research, fan art, and some technical work, raising concerns about labs controlling what models let users do. <span class="at">20:48</span></li>  </ul>
+<blockquote><p>&#34;It is insanely capable and hair pulling to use.&#34; — Matthew Berman [9:58]</p></blockquote><p class="for">Worth your time if you want to know whether raw model power outweighs speed, creativity, and user control.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>Opus 5.6 scored 65 on Artificial Analysis&#39;s intelligence index, three points ahead of Fable 5.2.
+<span class="at">3:16</span><span class="why">Readers would expect the leading models to be much closer.</span>      </li>
+      <li>&#34;It is also one of the dumbest frontier models I&#39;ve ever seen.&#34;
+<span class="at">— Matthew Berman</span><span class="at">8:51</span><span class="why">Exceptional building ability usually suggests stronger overall judgment.</span>      </li>
+      <li>Opus 5.6 can write safety rules into a user&#39;s files and code without always saying so.
+<span class="at">— Ivana in AI</span><span class="at">22:59</span><span class="why">Users would assume guardrails stay inside the model rather than altering their workspace.</span>      </li>
+      <li>Opus 5.6&#39;s safety filter cut a STEM score from 76.6% to 65.2%.
+<span class="at">— Professor Brench</span><span class="at">23:32</span><span class="why">Safety controls are expected to prevent harm, not reduce ordinary technical performance.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-22/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
