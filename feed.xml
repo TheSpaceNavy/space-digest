@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:57:44 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261224-replay-the-journey-from-0-to-1-from-mosaic-to-netscape/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261224-replay-the-journey-from-0-to-1-from-mosaic-to-netscape/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:57:02 +0000</pubDate>
+      <description>Netscape’s breakthrough came from building the internet’s missing pieces, not from following a grand startup plan.</description>
+    </item>
     <item>
       <title>The Coming Two-Tier AI Economy</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-the-coming-two-tier-ai-economy/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261209-the-parts-bottlenecking-american-manufacturing-amca/</guid>
       <pubDate>Thu, 10 Dec 2026 03:29:44 +0000</pubDate>
       <description>America’s manufacturing problem is not just missing factories—it is missing engineering knowledge and usable part designs.</description>
-    </item>
-    <item>
-      <title>#2594 - Luke Reagan</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261209-2594-luke-reagan/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261209-2594-luke-reagan/</guid>
-      <pubDate>Thu, 10 Dec 2026 03:31:01 +0000</pubDate>
-      <description>Hidden cities, vanished predators, and an AI breakthrough that may not exist all challenge familiar stories about the past.</description>
     </item>
   </channel>
 </rss>
