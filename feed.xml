@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:11:10 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Coming Two-Tier AI Economy</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-the-coming-two-tier-ai-economy/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-the-coming-two-tier-ai-economy/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:09:35 +0000</pubDate>
+      <description>The episode argues that the best AI may soon go first to a small group of powerful research partners.</description>
+    </item>
     <item>
       <title>REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261223-replay-neal-stephenson-on-the-metaverse-ai-and-what-comes/</link>
@@ -27,6 +34,13 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261223-claude-opus-5-6-everything-you-need-to-know/</guid>
       <pubDate>Wed, 23 Dec 2026 09:43:03 +0000</pubDate>
       <description>Claude Opus 5.6 may lead every benchmark, but its strongest new feature could also be its biggest weakness: deciding what you may do.</description>
+    </item>
+    <item>
+      <title>Advent Fasting Before Christmas Feasting | Fraddvent</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261223-advent-fasting-before-christmas-feasting-fraddvent/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261223-advent-fasting-before-christmas-feasting-fraddvent/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:09:09 +0000</pubDate>
+      <description>Christmas joy grows when we deliberately make room for it instead of rushing straight to the feast.</description>
     </item>
     <item>
       <title>Greatest UFC Fighter Reveals ALIEN Contact Protocol</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261209-2594-luke-reagan/</guid>
       <pubDate>Thu, 10 Dec 2026 03:31:01 +0000</pubDate>
       <description>Hidden cities, vanished predators, and an AI breakthrough that may not exist all challenge familiar stories about the past.</description>
-    </item>
-    <item>
-      <title>Apparently Anthropic Just Solved Math</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261208-apparently-anthropic-just-solved-math/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261208-apparently-anthropic-just-solved-math/</guid>
-      <pubDate>Wed, 09 Dec 2026 03:01:18 +0000</pubDate>
-      <description>One Anthropic mathematician claims Claude helped unlock a hidden structure behind nearly all major problems in number theory.</description>
-    </item>
-    <item>
-      <title>AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261208-ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:46:05 +0000</pubDate>
-      <description>AI could make filmmaking far cheaper and more open—but only if Hollywood and tech fix trust first.</description>
     </item>
   </channel>
 </rss>
