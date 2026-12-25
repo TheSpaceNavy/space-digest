@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:30:46 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Inside Apple Software Design [2019]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261225-replay-inside-apple-software-design-2019/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261225-replay-inside-apple-software-design-2019/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:28:57 +0000</pubDate>
+      <description>Apple’s most famous software came from tiny teams, ruthless focus, and surprising trust in individual contributors.</description>
+    </item>
+    <item>
+      <title>#368 Matty Roberts - Navy SEAL Recounts Operation Red Wings &amp; Seeing Marcus Luttrell Alive</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261225-368-matty-roberts-navy-seal-recounts-operation-red-wings/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261225-368-matty-roberts-navy-seal-recounts-operation-red-wings/</guid>
+      <pubDate>Fri, 25 Dec 2026 14:30:19 +0000</pubDate>
+      <description>Elite training, combat and even near-death injuries did not cure Matty Roberts’ fear—it only hid it.</description>
+    </item>
     <item>
       <title>The Hardest Sayings of Jesus Explained by a Biblical Scholar | Dr. Michael Barber | Last Call Ep. 46</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261224-the-hardest-sayings-of-jesus-explained-by-a-biblical-scholar/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-the-quiet-nationalization-of-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 03:29:10 +0000</pubDate>
       <description>AI labs are becoming part of the national-security system, with decisions moving behind closed doors.</description>
-    </item>
-    <item>
-      <title>Ranking the Animals I Most Want to Kill | John Henry Spann | Last Call Ep. 44</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261210-ranking-the-animals-i-most-want-to-kill-john-henry-spann/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261210-ranking-the-animals-i-most-want-to-kill-john-henry-spann/</guid>
-      <pubDate>Fri, 11 Dec 2026 04:12:50 +0000</pubDate>
-      <description>The episode argues that hunting can build virtue by making people face nature, danger, death, and responsibility.</description>
-    </item>
-    <item>
-      <title>I Made 47 Predictions About AI. Here’s How I Did</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-i-made-47-predictions-about-ai-heres-how-i-did/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-i-made-47-predictions-about-ai-heres-how-i-did/</guid>
-      <pubDate>Fri, 11 Dec 2026 04:13:21 +0000</pubDate>
-      <description>The AI forecast went better than expected—but the judges agreed on fewer than half the predictions.</description>
     </item>
   </channel>
 </rss>
