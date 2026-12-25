@@ -5,14 +5,35 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:19:08 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Hardest Sayings of Jesus Explained by a Biblical Scholar | Dr. Michael Barber | Last Call Ep. 46</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261224-the-hardest-sayings-of-jesus-explained-by-a-biblical-scholar/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261224-the-hardest-sayings-of-jesus-explained-by-a-biblical-scholar/</guid>
+      <pubDate>Fri, 25 Dec 2026 02:10:48 +0000</pubDate>
+      <description>Jesus’s hardest sayings become clearer when “coming,” “hatred,” and “not knowing” mean more than they first appear.</description>
+    </item>
     <item>
       <title>REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261224-replay-the-journey-from-0-to-1-from-mosaic-to-netscape/</link>
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261224-replay-the-journey-from-0-to-1-from-mosaic-to-netscape/</guid>
       <pubDate>Thu, 24 Dec 2026 13:57:02 +0000</pubDate>
       <description>Netscape’s breakthrough came from building the internet’s missing pieces, not from following a grand startup plan.</description>
+    </item>
+    <item>
+      <title>6 Things to Build With AI Before 2027</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261224-6-things-to-build-with-ai-before-2027/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261224-6-things-to-build-with-ai-before-2027/</guid>
+      <pubDate>Fri, 25 Dec 2026 02:11:19 +0000</pubDate>
+      <description>The best AI projects are personal tools that reshape your work, health, creativity, and play.</description>
+    </item>
+    <item>
+      <title>#2601 - Brian Redban</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261224-2601-brian-redban/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261224-2601-brian-redban/</guid>
+      <pubDate>Fri, 25 Dec 2026 02:12:33 +0000</pubDate>
+      <description>Autonomous cars, private jokes, cults, comic-book logic, and one horrifying hotel discovery collide in a wildly unpredictable conversation.</description>
     </item>
     <item>
       <title>The Coming Two-Tier AI Economy</title>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261210-i-made-47-predictions-about-ai-heres-how-i-did/</guid>
       <pubDate>Fri, 11 Dec 2026 04:13:21 +0000</pubDate>
       <description>The AI forecast went better than expected—but the judges agreed on fewer than half the predictions.</description>
-    </item>
-    <item>
-      <title>#364 Alex White - NSA Engineer&#39;s Account of Snowden and the Biggest Leak in US History</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261210-364-alex-white-nsa-engineers-account-of-snowden-and-the/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:51:13 +0000</pubDate>
-      <description>A former intelligence engineer says the biggest privacy threats are ordinary apps, silent phone exploits, and devices we trust.</description>
-    </item>
-    <item>
-      <title>#2595 - Jessica Jackson &amp; Josh Dubin</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261210-2595-jessica-jackson-josh-dubin/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261210-2595-jessica-jackson-josh-dubin/</guid>
-      <pubDate>Fri, 11 Dec 2026 04:14:28 +0000</pubDate>
-      <description>A broken supervision system can turn work, illness, or taking out the trash into a path back to prison.</description>
-    </item>
-    <item>
-      <title>The Parts Bottlenecking American Manufacturing | Amca</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261209-the-parts-bottlenecking-american-manufacturing-amca/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261209-the-parts-bottlenecking-american-manufacturing-amca/</guid>
-      <pubDate>Thu, 10 Dec 2026 03:29:44 +0000</pubDate>
-      <description>America’s manufacturing problem is not just missing factories—it is missing engineering knowledge and usable part designs.</description>
     </item>
   </channel>
 </rss>
