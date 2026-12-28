@@ -4,8 +4,15 @@
   <title>Space Digest — Tightbeam</title>
   <link>https://thespacenavy.github.io/space-digest/tightbeam/</link>
   <description>A narrow beam on each person and subject worth following.</description>
-  <lastBuildDate>Mon, 28 Dec 2026 15:07:12 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 19:00:42 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/tightbeam/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Peter Diamandis · America Needs a New Social Contract</title>
+    <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-12-28-america-needs-a-new-social-contract/</link>
+    <guid isPermaLink="false">tightbeam:diamandis/2026-12-28-america-needs-a-new-social-contract</guid>
+    <pubDate>Mon, 28 Dec 2026 19:00:14 +0000</pubDate>
+    <description>America’s old promises are breaking under superintelligence and robotics, forcing a choice about what social contracts come next.</description>
+  </item>
   <item>
     <title>Peter Diamandis · Your Next Career Starts at 65 Years Old</title>
     <link>https://thespacenavy.github.io/space-digest/tightbeam/diamandis/2026-12-17-your-next-career-starts-at-65-years-old/</link>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">tightbeam:elonmusk/2026-10-14</guid>
     <pubDate>Thu, 15 Oct 2026 00:03:30 +0000</pubDate>
     <description>Elon Musk highlighted Grok, SpaceX, Starlink, self-driving, and other technology updates.</description>
-  </item>
-  <item>
-    <title>Elon Musk · 13 October 2026</title>
-    <link>https://thespacenavy.github.io/space-digest/tightbeam/elonmusk/2026-10-13/</link>
-    <guid isPermaLink="false">tightbeam:elonmusk/2026-10-13</guid>
-    <pubDate>Wed, 14 Oct 2026 00:15:43 +0000</pubDate>
-    <description>Elon Musk focused mainly on Grok, AI infrastructure, SpaceX, and Tesla safety.</description>
   </item>
 </channel>
 </rss>
