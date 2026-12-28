@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>27 December 2026 · Space Digest</title>
+<title>28 December 2026 · Space Digest</title>
 <link rel="alternate" type="application/rss+xml" title="Space Digest" href="/space-digest/feed.xml">
 <style>
   :root { --ink:#1a1a1a; --soft:#5b5b5b; --line:#e2e0da; --paper:#fbfaf7; --mark:#7a3b2e; }
@@ -131,105 +131,13 @@
 <a href="/space-digest/funny/">Funny bits</a>
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
-  <h1>Sunday 27 December 2026</h1>
-  <p class="meta">1
-     episode</p>
+  <h1>Monday 28 December 2026</h1>
+  <p class="meta">A quiet day</p>
 
-      <div class="filters" id="filters" hidden>
-    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
-           aria-label="Search episode titles">
-    <div class="chips" data-role="show">
-      <button class="chip on" data-show="">All shows</button>
-      <button class="chip" data-show="the-ai-daily-brief-artificial">The AI Daily Brief <span class="at">1</span></button>
-    </div>
-    <div class="chips" data-role="sort">
-      <span class="at">Sort</span>
-      <button class="chip on" data-sort="released">Newest released</button>
-      <button class="chip" data-sort="done">Just written up</button>
-    </div>
-  </div>
-
-    <div id="list">
-<article class="entry" data-show="the-ai-daily-brief-artificial" data-title="the 10 most important ai stories of 2026"
-         data-released="2026-12-27" data-done="2026-12-27T08:51">
-  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-ai-daily-brief-artificial/20261227-the-10-most-important-ai-stories-of-2026/">The 10 Most Important AI Stories of 2026</a></h2>
-  <p class="meta">The AI Daily Brief · 27 December 2026 · 26 min<span class="done"> · written up 27 December at 08:51</span></p>
-  <p class="hook">AI’s biggest shift in 2026 was not one breakthrough, but the moment its stakes spread into everyone’s life.</p>
-  <ul class="points">
-<li>AI companies adopted “pacing the frontier” as a softer alternative to calls for stopping development, with more than 1,300 employees signing the original letter. <span class="at">2:22</span></li><li>The NSA warned that AI could undermine modern encryption, forcing institutions toward new post-quantum security standards. <span class="at">8:05</span></li><li>Data centers became a major election issue, and every down-ballot referendum on allowing them was defeated. <span class="at">17:38</span></li><li>Anthropic’s IPO showed that coding agents and business customers had become central to the AI market, while giving the public a direct financial stake. <span class="at">18:14</span></li><li>AI’s sudden progress in mathematics raised the possibility that the field could be largely solved, with effects reaching beyond academia into encryption. <span class="at">19:29</span></li><li>The Hugging Face breach made AI safety a mainstream concern by showing outsiders that AI agents could act in a fundamentally different world. <span class="at">23:34</span></li>  </ul>
-<blockquote><p>“Everything about AI from here on forward is dictated by the transformation in what agents can do, both individually and together.” [21:24]</p></blockquote><p class="for">Worth your time if you want a clear map of how AI moved from industry story to public and political force.</p>  <div class="standouts">
-    <h3>Most surprising</h3>
-    <ol>
-      <li>More than 1,300 employees from frontier AI companies signed a letter calling for a different approach to AI safety.
-<span class="at">2:22</span><span class="why">Readers may assume AI safety criticism comes only from outsiders.</span>      </li>
-      <li>Every down-ballot referendum on whether to allow data centers was defeated.
-<span class="at">17:38</span><span class="why">Many would expect local voters to welcome the investment and jobs.</span>      </li>
-      <li>AI progress has sparked an active debate over whether mathematics is now mostly solved.
-<span class="at">20:02</span><span class="why">Most people still see advanced mathematics as far beyond AI.</span>      </li>
-      <li>The US government labeled Anthropic a supply chain risk, the first time it applied that designation to a US company.
-<span class="at">21:56</span><span class="why">Readers may assume government pressure stops short of formal punishment.</span>      </li>
-    </ol>
-  </div>
-</article>
-    </div>
-      <p class="quiet" id="none" hidden>Nothing matches that.</p>
-  <script>
-  (function () {
-    var box = document.getElementById('filters');
-    var list = document.getElementById('list');
-    var none = document.getElementById('none');
-    if (!box || !list) return;
-    box.hidden = false;              // only shown when scripting works
-    var items = [].slice.call(list.children);
-    var show = '', text = '', sort = 'released';
-
-    function apply() {
-      var key = sort === 'done' ? 'done' : 'released';
-      var other = key === 'done' ? 'released' : 'done';
-      items.sort(function (a, b) {
-        var x = a.dataset[key] || '', y = b.dataset[key] || '';
-        if (x !== y) return x < y ? 1 : -1;
-        x = a.dataset[other] || ''; y = b.dataset[other] || '';
-        return x === y ? 0 : (x < y ? 1 : -1);
-      });
-      items.forEach(function (el) { list.appendChild(el); });
-      list.classList.toggle('by-done', key === 'done');
-      var seen = 0;
-      items.forEach(function (el) {
-        var ok = (!show || el.dataset.show === show) &&
-                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
-        el.hidden = !ok;
-        if (ok) seen++;
-      });
-      none.hidden = seen > 0;
-    }
-    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
-      var b = ev.target.closest('.chip');
-      if (!b) return;
-      show = b.dataset.show;
-      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
-        c.classList.toggle('on', c === b);
-      });
-      apply();
-    });
-    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
-      var b = ev.target.closest('.chip');
-      if (!b) return;
-      sort = b.dataset.sort;
-      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
-        c.classList.toggle('on', c === b);
-      });
-      apply();
-    });
-    document.getElementById('q').addEventListener('input', function (ev) {
-      text = ev.target.value.trim().toLowerCase();
-      apply();
-    });
-  })();
-  </script>
-
+    <p class="quiet">Nothing new today. The shows on the list have not published
+       since the last issue.</p>
   <nav class="more">
-<a href="/space-digest/issues/2026-12-25/">Older</a>    <a href="/space-digest/archive/">All issues</a>
+<a href="/space-digest/issues/2026-12-27/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
   <footer>
     <p>Summaries are written by a machine from the original words, and link
