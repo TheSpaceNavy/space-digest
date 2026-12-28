@@ -5,8 +5,22 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:07:11 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261228-replay-mellody-hobson-and-ben-horowitz-talk-investing-career/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261228-replay-mellody-hobson-and-ben-horowitz-talk-investing-career/</guid>
+      <pubDate>Mon, 28 Dec 2026 15:05:48 +0000</pubDate>
+      <description>Patient investing means ignoring the panic, studying the business, and waiting for value to become visible.</description>
+    </item>
+    <item>
+      <title>#369 Bryon Hargis - Former SpaceX Exec: “We’ve Lost the World War II Mentality”</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261228-369-bryon-hargis-former-spacex-exec-weve-lost-the-world-war/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261228-369-bryon-hargis-former-spacex-exec-weve-lost-the-world-war/</guid>
+      <pubDate>Mon, 28 Dec 2026 15:06:43 +0000</pubDate>
+      <description>America may have the weapons technology it needs—but not the factories, funding, or urgency to build enough of it.</description>
+    </item>
     <item>
       <title>The 10 Most Important AI Stories of 2026</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261227-the-10-most-important-ai-stories-of-2026/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261211-jre-mma-show-190-with-arman-tsarukyan/</guid>
       <pubDate>Sat, 12 Dec 2026 04:46:38 +0000</pubDate>
       <description>A late start, major back injury and years of doubt did not weaken Arman Tsarukyan’s drive to rule lightweight.</description>
-    </item>
-    <item>
-      <title>An AI Pause Is Becoming a Real Possibility</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261211-an-ai-pause-is-becoming-a-real-possibility/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261211-an-ai-pause-is-becoming-a-real-possibility/</guid>
-      <pubDate>Sat, 12 Dec 2026 04:45:25 +0000</pubDate>
-      <description>AI leaders who once rejected a pause are now proposing limits, waiting periods, and shared stopping points.</description>
-    </item>
-    <item>
-      <title>The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261210-the-zero-person-biotech-tacit-labs-nicole-fitzgerald/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261210-the-zero-person-biotech-tacit-labs-nicole-fitzgerald/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:49:53 +0000</pubDate>
-      <description>The next biotech breakthrough may come from AI systems that run experiments, not just answer scientific questions.</description>
     </item>
   </channel>
 </rss>
