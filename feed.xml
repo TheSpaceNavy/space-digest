@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:24:53 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]</title>
@@ -13,6 +13,27 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261228-replay-mellody-hobson-and-ben-horowitz-talk-investing-career/</guid>
       <pubDate>Mon, 28 Dec 2026 15:05:48 +0000</pubDate>
       <description>Patient investing means ignoring the panic, studying the business, and waiting for value to become visible.</description>
+    </item>
+    <item>
+      <title>[Rebroadcast] Understanding Dynorphins I: Exploring Unwillingness</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-optimalwork-podcast/20261228-rebroadcast-understanding-dynorphins-i-exploring/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-optimalwork-podcast/20261228-rebroadcast-understanding-dynorphins-i-exploring/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:22:00 +0000</pubDate>
+      <description>Unwillingness is not proof you are failing; it may be the clearest signal of where growth is possible.</description>
+    </item>
+    <item>
+      <title>Is America Doomed to Repeat the Fall of Rome? (Dr. Thomas Madden) | Ep. 611</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261228-is-america-doomed-to-repeat-the-fall-of-rome-dr-thomas/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261228-is-america-doomed-to-repeat-the-fall-of-rome-dr-thomas/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:21:16 +0000</pubDate>
+      <description>Republics rarely collapse from outside attack; they rot when citizens forget the history that protects their freedom.</description>
+    </item>
+    <item>
+      <title>Debating 2027 AI Predictions with Kevin Roose</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261228-debating-2027-ai-predictions-with-kevin-roose/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261228-debating-2027-ai-predictions-with-kevin-roose/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:21:49 +0000</pubDate>
+      <description>The big 2027 surprise may be that AI gets smarter while personal agents, robots, and hardware go nowhere.</description>
     </item>
     <item>
       <title>#369 Bryon Hargis - Former SpaceX Exec: “We’ve Lost the World War II Mentality”</title>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261212-what-if-superintelligence-belonged-to-everyone-prime/</guid>
       <pubDate>Sat, 12 Dec 2026 17:10:44 +0000</pubDate>
       <description>Superintelligence may emerge from competing networks of agents—not one all-powerful AI—and that could preserve human choice.</description>
-    </item>
-    <item>
-      <title>Epstein’s Secret Science Network Exposed (They Controlled Everything!)</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261212-epsteins-secret-science-network-exposed-they-controlled/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261212-epsteins-secret-science-network-exposed-they-controlled/</guid>
-      <pubDate>Sun, 13 Dec 2026 05:21:53 +0000</pubDate>
-      <description>The episode argues that a postwar network of intelligence, crime, money, and secret technology may have operated beyond democratic control.</description>
-    </item>
-    <item>
-      <title>The Missing Layer Between AI Models and Real Work | Benedict Evans &amp; Steven Sinofsky</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261211-the-missing-layer-between-ai-models-and-real-work-benedict/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:21:39 +0000</pubDate>
-      <description>AI may create more work than it removes unless someone invents better ways to use it.</description>
-    </item>
-    <item>
-      <title>JRE MMA Show #190 with Arman Tsarukyan</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261211-jre-mma-show-190-with-arman-tsarukyan/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261211-jre-mma-show-190-with-arman-tsarukyan/</guid>
-      <pubDate>Sat, 12 Dec 2026 04:46:38 +0000</pubDate>
-      <description>A late start, major back injury and years of doubt did not weaken Arman Tsarukyan’s drive to rule lightweight.</description>
     </item>
   </channel>
 </rss>
