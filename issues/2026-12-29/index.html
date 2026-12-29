@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Tuesday 29 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="replay: designing a culture of reinvention [2020]"
+         data-released="2026-12-29" data-done="2026-12-29T09:29">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261229-replay-designing-a-culture-of-reinvention-2020/">REPLAY: Designing a Culture of Reinvention [2020]</a></h2>
+  <p class="meta">The a16z Show · 29 December 2026 · 43 min<span class="done"> · written up 29 December at 09:29</span></p>
+  <p class="hook">Netflix’s culture grew by learning when process, confidence, and even its own values were getting in the way.</p>
+  <ul class="points">
+<li>Reed Hastings says too much process at Pure Software rewarded process-followers and gradually pushed out creative mavericks. <span class="at">1:41</span></li><li>Pure Software failed to adapt when the market moved from C to Java, forcing it into increasingly complicated acquisitions. <span class="at">2:18</span></li><li>Netflix defines culture through the behaviors that lead to promotion or dismissal, not just through written values. <span class="at">6:36</span></li><li>Executives are encouraged to challenge the CEO by asking, “If you were CEO, what would be different at Netflix?” <span class="at">11:34</span></li><li>Hastings says he handles painful criticism by asking, “Tell me more” and “What else?” instead of arguing. <span class="at">13:43</span></li><li>Netflix added more relationship-building after deciding Brazil’s approach produced better feedback and was more efficient. <span class="at">19:22</span></li>  </ul>
+<blockquote><p>“Getting feedback in the pain is like doing crunches or push-ups.” — Reed Hastings [14:19]</p></blockquote><p class="for">Worth your time if you want to understand how companies stay flexible as they grow.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>“The cultural effect was that the people who prospered were the people who could develop and follow process well.”
+<span class="at">— Reed Hastings</span><span class="at">1:41</span><span class="why">Readers might expect process to improve a company without driving out creative employees.</span>      </li>
+      <li>“the stock went down 75%.”
+<span class="at">31:32</span><span class="why">Readers might expect a pricing mistake to hurt, but not erase three quarters of stock value.</span>      </li>
+      <li>Netflix improved its competitive position by raising DVD queue fulfillment from 96% to 98%.
+<span class="at">35:45</span><span class="why">Readers might expect a flashy side project, not a two-point gain, to have mattered most.</span>      </li>
+      <li>Reed says he “wish[es] I had led it at all” about Netflix’s inclusion effort.
+<span class="at">— Reed Hastings</span><span class="at">39:02</span><span class="why">Readers might expect the CEO to claim ownership of the change.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-28/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
