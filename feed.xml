@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:46:19 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>REPLAY: Designing a Culture of Reinvention [2020]</title>
@@ -13,6 +13,20 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261229-replay-designing-a-culture-of-reinvention-2020/</guid>
       <pubDate>Tue, 29 Dec 2026 15:29:56 +0000</pubDate>
       <description>Netflix’s culture grew by learning when process, confidence, and even its own values were getting in the way.</description>
+    </item>
+    <item>
+      <title>How I Use AI Now vs. a Year Ago</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261229-how-i-use-ai-now-vs-a-year-ago/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261229-how-i-use-ai-now-vs-a-year-ago/</guid>
+      <pubDate>Wed, 30 Dec 2026 03:40:27 +0000</pubDate>
+      <description>AI is becoming less a chatbot you use and more a personal system that runs work for you.</description>
+    </item>
+    <item>
+      <title>#2602 - Brian Cory Dobbs</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261229-2602-brian-cory-dobbs/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261229-2602-brian-cory-dobbs/</guid>
+      <pubDate>Wed, 30 Dec 2026 03:41:31 +0000</pubDate>
+      <description>The episode argues that NASA may have overlooked signs of life—and even lost civilizations—on Mars.</description>
     </item>
     <item>
       <title>REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261214-365-kyle-vowinkel-inside-americas-most-elite-law-enforcement/</guid>
       <pubDate>Mon, 14 Dec 2026 17:58:25 +0000</pubDate>
       <description>Elite rescue work depends as much on patience, empathy, and family sacrifice as on weapons and courage.</description>
-    </item>
-    <item>
-      <title>The Five Worlds of Computing | Tim Roughgarden on P vs. NP</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261213-the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261213-the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np/</guid>
-      <pubDate>Sun, 13 Dec 2026 17:30:08 +0000</pubDate>
-      <description>AI is starting to challenge assumptions about which problems computers can solve—and even when P versus NP might be settled.</description>
-    </item>
-    <item>
-      <title>The AI Gap Is Becoming a Chasm</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261213-the-ai-gap-is-becoming-a-chasm/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261213-the-ai-gap-is-becoming-a-chasm/</guid>
-      <pubDate>Sun, 13 Dec 2026 17:29:24 +0000</pubDate>
-      <description>AI is widening the gap between companies that redesign work around it and those merely adding tools.</description>
     </item>
   </channel>
 </rss>
