@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:55:57 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Straight Outta Compton, The Interview [2015]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261230-replay-straight-outta-compton-the-interview-2015/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261230-replay-straight-outta-compton-the-interview-2015/</guid>
+      <pubDate>Wed, 30 Dec 2026 15:54:31 +0000</pubDate>
+      <description>N.W.A. turned police brutality, industry rejection, and personal struggle into a blueprint for lasting cultural power.</description>
+    </item>
     <item>
       <title>REPLAY: Designing a Culture of Reinvention [2020]</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261229-replay-designing-a-culture-of-reinvention-2020/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261214-how-gpt-6-3-astra-changes-what-you-can-build-with-ai/</guid>
       <pubDate>Tue, 15 Dec 2026 06:15:55 +0000</pubDate>
       <description>GPT 6.3 Astra’s biggest breakthrough may be making advanced creation cheap enough for ordinary users to try.</description>
-    </item>
-    <item>
-      <title>#365 Kyle Vowinkel - Inside America’s Most Elite Law Enforcement Unit: FBI HRT</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261214-365-kyle-vowinkel-inside-americas-most-elite-law-enforcement/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20261214-365-kyle-vowinkel-inside-americas-most-elite-law-enforcement/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:58:25 +0000</pubDate>
-      <description>Elite rescue work depends as much on patience, empathy, and family sacrifice as on weapons and courage.</description>
     </item>
   </channel>
 </rss>

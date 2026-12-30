@@ -132,10 +132,102 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Wednesday 30 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="replay: straight outta compton, the interview [2015]"
+         data-released="2026-12-30" data-done="2026-12-30T09:54">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261230-replay-straight-outta-compton-the-interview-2015/">REPLAY: Straight Outta Compton, The Interview [2015]</a></h2>
+  <p class="meta">The a16z Show · 30 December 2026 · 48 min<span class="done"> · written up 30 December at 09:54</span></p>
+  <p class="hook">N.W.A. turned police brutality, industry rejection, and personal struggle into a blueprint for lasting cultural power.</p>
+  <ul class="points">
+<li>F. Gary Gray says choosing which events to film was difficult because N.W.A.’s story covered a decade of controversy and drama. <span class="at">2:15</span></li><li>Ice Cube says “Fuck tha Police” protested how Black and brown teenagers were treated during Los Angeles’s war on gangs. <span class="at">3:51</span></li><li>Ice Cube argues that cameras and body cams finally showed the wider public abuses Black communities had known for generations. <span class="at">5:35</span></li><li>O’Shea Jackson Jr. says he auditioned for two years and saw playing his father as a duty to protect his family’s legacy. <span class="at">7:46</span></li><li>Jason Mitchell prepared for Eazy-E by learning his accent and mannerisms, studying rap and boxing, and eating 4,000 calories daily. <span class="at">12:49</span></li><li>The cast recorded the entire *Straight Outta Compton* album in eight weeks while changing their bodies and learning new skills. <span class="at">15:09</span></li>  </ul>
+<blockquote><p>“Everything we did wasn&#39;t positive. That&#39;s not what we saying, but everything we did was honest.” — Ice Cube [23:44]</p></blockquote><p class="for">Worth your time if you want the untidy truth behind a landmark music story.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>“I was auditioning for two years before I got the part.”
+<span class="at">— O’Shea Jackson Jr.</span><span class="at">7:46</span><span class="why">Viewers might assume Ice Cube’s son received the role automatically.</span>      </li>
+      <li>Jason Mitchell ate 4,000 calories a day to transform into Eazy-E.
+<span class="at">— Jason Mitchell</span><span class="at">12:49</span><span class="why">Most viewers would not expect the role to require major physical preparation.</span>      </li>
+      <li>The cast recorded the entire *Straight Outta Compton* album in eight weeks.
+<span class="at">— F. Gary Gray</span><span class="at">15:09</span><span class="why">Viewers might assume the music was recreated separately from acting.</span>      </li>
+      <li>“There was no real examples of guys stepping up and doing it the way they did.”
+<span class="at">29:37</span><span class="why">Later hip-hop entrepreneurs seemed to have established precedents to follow.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-29/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>
