@@ -132,10 +132,100 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Thursday 31 December 2026</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-a16z-show">The a16z Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-a16z-show" data-title="replay: making culture, making influence: dapper dan [2019]"
+         data-released="2026-12-31" data-done="2026-12-31T10:22">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-a16z-show/20261231-replay-making-culture-making-influence-dapper-dan-2019/">REPLAY: Making Culture, Making Influence: Dapper Dan [2019]</a></h2>
+  <p class="meta">The a16z Show · 31 December 2026 · 1h 8m<span class="done"> · written up 31 December at 10:22</span></p>
+  <p class="hook">Dapper Dan turned Harlem’s street culture into high fashion—and forced luxury brands to recognize its value.</p>
+  <ul class="points">
+<li>Dapper Dan remembers 1950s Harlem as a close village shaped by migrants from across the South. <span class="at">2:11</span></li><li>His father arrived from the South at twelve, while his grandfather had been enslaved. <span class="at">5:04</span></li><li>After catching a department store overcharging him, he realized reading could help him escape difficult situations. <span class="at">10:33</span></li><li>Harlem’s street culture shifted into a drug culture in the 1960s, drawing him into crime and changing how people lived. <span class="at">13:58</span></li><li>After seeing an alleged Malcolm X assassin respected in jail, he vowed not to be imprisoned for harming his own community. <span class="at">15:06</span></li><li>When suppliers cut him off, he began making clothes himself, later employing 23 Senegalese tailors. <span class="at">35:14</span></li>  </ul>
+<blockquote><p>“I’ma read my way out of it.” — Dapper Dan [11:05]</p></blockquote><p class="for">Worth your time if you want to understand how culture, crime, fashion, and race reshaped luxury clothing.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>His grandfather was born enslaved and later became free.
+<span class="at">— Dapper Dan</span><span class="at">5:04</span><span class="why">His family’s connection to slavery was much more recent than many listeners would expect.</span>      </li>
+      <li>“I counted 144 tour buses that came through. I ain&#39;t sell one t-shirt.”
+<span class="at">51:33</span><span class="why">Huge tourist traffic produced zero sales.</span>      </li>
+      <li>“I&#39;m a black man before I&#39;m a brand.”
+<span class="at">1:00:30</span><span class="why">He made racial accountability part of a major luxury partnership.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-30/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>

@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:23:21 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Making Culture, Making Influence: Dapper Dan [2019]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261231-replay-making-culture-making-influence-dapper-dan-2019/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261231-replay-making-culture-making-influence-dapper-dan-2019/</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:58 +0000</pubDate>
+      <description>Dapper Dan turned Harlem’s street culture into high fashion—and forced luxury brands to recognize its value.</description>
+    </item>
     <item>
       <title>The Most SHOCKING UFO Revelations Happened THIS Year!</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/american-alchemy-with-jesse-michels/20261230-the-most-shocking-ufo-revelations-happened-this-year/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261215-2596-william-shatner/</guid>
       <pubDate>Tue, 15 Dec 2026 18:28:06 +0000</pubDate>
       <description>Spaceflight, AI, wolves, vaccines, and war all lead to one bleak idea: humanity has solutions but lacks the will to use them.</description>
-    </item>
-    <item>
-      <title>The New Theory of the Game | Reid Hoffman on Building in the AI Era</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261214-the-new-theory-of-the-game-reid-hoffman-on-building-in-the/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261214-the-new-theory-of-the-game-reid-hoffman-on-building-in-the/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:57:05 +0000</pubDate>
-      <description>AI may remake work and society, but the biggest advantage will go to people who learn to use it well.</description>
     </item>
   </channel>
 </rss>
