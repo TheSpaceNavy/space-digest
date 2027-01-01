@@ -5,7 +5,7 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:40:04 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>REPLAY: Making Culture, Making Influence: Dapper Dan [2019]</title>
@@ -13,6 +13,27 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261231-replay-making-culture-making-influence-dapper-dan-2019/</guid>
       <pubDate>Thu, 31 Dec 2026 16:22:58 +0000</pubDate>
       <description>Dapper Dan turned Harlem’s street culture into high fashion—and forced luxury brands to recognize its value.</description>
+    </item>
+    <item>
+      <title>Ranking the Best and Worst Popes in History | Historian Thomas Madden | Last Call Ep. 47</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261231-ranking-the-best-and-worst-popes-in-history-historian-thomas/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/pints-with-aquinas/20261231-ranking-the-best-and-worst-popes-in-history-historian-thomas/</guid>
+      <pubDate>Fri, 01 Jan 2027 04:33:24 +0000</pubDate>
+      <description>The best popes built institutions and defended the faith, while the worst sold the office, fought rivals, and even tried a corpse.</description>
+    </item>
+    <item>
+      <title>#2603 - Brian Simpson</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261231-2603-brian-simpson/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261231-2603-brian-simpson/</guid>
+      <pubDate>Fri, 01 Jan 2027 04:34:59 +0000</pubDate>
+      <description>From octopuses to AI and fight fixing, the episode argues that survival rewards adaptability—but humans keep creating new dangers.</description>
+    </item>
+    <item>
+      <title>15 AI Ideas That Will Define 2027</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261231-15-ai-ideas-that-will-define-2027/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261231-15-ai-ideas-that-will-define-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 04:33:35 +0000</pubDate>
+      <description>AI may soon improve itself, reshape software, and fill the internet with agents faster than people can adapt.</description>
     </item>
     <item>
       <title>The Most SHOCKING UFO Revelations Happened THIS Year!</title>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261216-2597-timothy-alberino/</guid>
       <pubDate>Wed, 16 Dec 2026 18:57:04 +0000</pubDate>
       <description>The episode argues that UFO stories may point to secret human operations, nonhuman beings, and a coming religious crisis.</description>
-    </item>
-    <item>
-      <title>The Next Big Shift in How We Use AI</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261215-the-next-big-shift-in-how-we-use-ai/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261215-the-next-big-shift-in-how-we-use-ai/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:47:29 +0000</pubDate>
-      <description>AI may be shifting from tools we operate to agents we direct—and Skydive shows what that could feel like.</description>
-    </item>
-    <item>
-      <title>AI Needs a New Capital Playbook | Alan Waxman</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261215-ai-needs-a-new-capital-playbook-alan-waxman/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261215-ai-needs-a-new-capital-playbook-alan-waxman/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:26:35 +0000</pubDate>
-      <description>AI is forcing companies to rethink how they raise money, price products, and survive expensive infrastructure bets.</description>
-    </item>
-    <item>
-      <title>#2596 - William Shatner</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261215-2596-william-shatner/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261215-2596-william-shatner/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:28:06 +0000</pubDate>
-      <description>Spaceflight, AI, wolves, vaccines, and war all lead to one bleak idea: humanity has solutions but lacks the will to use them.</description>
     </item>
   </channel>
 </rss>
