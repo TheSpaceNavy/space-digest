@@ -132,10 +132,104 @@
 <a href="/space-digest/feed.xml">RSS</a>
   </nav>
   <h1>Friday 1 January 2027</h1>
-  <p class="meta">A quiet day</p>
+  <p class="meta">1
+     episode</p>
 
-    <p class="quiet">Nothing new today. The shows on the list have not published
-       since the last issue.</p>
+      <div class="filters" id="filters" hidden>
+    <input type="search" id="q" placeholder="Search titles…" autocomplete="off"
+           aria-label="Search episode titles">
+    <div class="chips" data-role="show">
+      <button class="chip on" data-show="">All shows</button>
+      <button class="chip" data-show="the-shawn-ryan-show">The Shawn Ryan Show <span class="at">1</span></button>
+    </div>
+    <div class="chips" data-role="sort">
+      <span class="at">Sort</span>
+      <button class="chip on" data-sort="released">Newest released</button>
+      <button class="chip" data-sort="done">Just written up</button>
+    </div>
+  </div>
+
+    <div id="list">
+<article class="entry" data-show="the-shawn-ryan-show" data-title="#370 rob luna - will ai take your job in the next 2 years?"
+         data-released="2027-01-01" data-done="2027-01-01T10:45">
+  <h2 style="margin-top:0"><a href="/space-digest/episodes/the-shawn-ryan-show/20270101-370-rob-luna-will-ai-take-your-job-in-the-next-2-years/">#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?</a></h2>
+  <p class="meta">The Shawn Ryan Show · 1 January 2027 · 1h 25m<span class="done"> · written up 1 January at 10:45</span></p>
+  <p class="hook">AI may cure cancer soon while making millions of workers economically irrelevant.</p>
+  <ul class="points">
+<li>AI is raising corporate profits without giving displaced workers a new paycheck or a share of the gains. <span class="at">8:36</span></li><li>The speakers warn that mass layoffs could weaken consumer spending and threaten the wider economy. <span class="at">10:41</span></li><li>Rob Luna expects AI to widen the wealth gap while creating an unprecedented number of multimillionaires. <span class="at">11:43</span></li><li>Luna says AI could plausibly help cure cancer within four or five years, even as inequality worsens. <span class="at">13:21</span></li><li>Workers must use AI to multiply their output or risk becoming unemployable and irrelevant. <span class="at">14:33</span></li><li>The speakers recommend trades and entrepreneurship over most college paths, pointing to trades companies sold for millions. <span class="at">26:11</span></li>  </ul>
+<blockquote><p>&#34;It&#39;s plausible we could see cancer cured in the next four to five years.&#34; — Rob Luna [13:21]</p></blockquote><p class="for">Worth your time if you want blunt ideas about AI, money, work, and preparing for economic disruption.</p>  <div class="standouts">
+    <h3>Most surprising</h3>
+    <ol>
+      <li>A roofing company plans to cut its mid-level managers from about 52 to 15 using AI.
+<span class="at">— Rob Luna</span><span class="at">9:07</span><span class="why">Most readers expect AI to assist managers, not eliminate nearly three-quarters of them.</span>      </li>
+      <li>&#34;It&#39;s plausible we could see cancer cured in the next four to five years.&#34;
+<span class="at">— Rob Luna</span><span class="at">13:21</span><span class="why">Few people expect AI to produce a near-term cancer cure.</span>      </li>
+      <li>Anthropic reportedly grew from about $4 billion in revenue to $55 billion, with roughly half a trillion projected by 2030.
+<span class="at">32:15</span><span class="why">That scale dwarfs normal expectations for a fast-growing technology company.</span>      </li>
+      <li>The U.S. now spends more than a trillion dollars servicing debt, exceeding annual defense spending.
+<span class="at">43:28</span><span class="why">Most readers still assume defense is the government’s larger bill.</span>      </li>
+      <li>&#34;I don&#39;t own any anybody. I&#39;ve owned zero cryptocurrency for the last two years.&#34;
+<span class="at">1:06:56</span><span class="why">A finance speaker discussing crypto might be expected to keep a small position.</span>      </li>
+    </ol>
+  </div>
+</article>
+    </div>
+      <p class="quiet" id="none" hidden>Nothing matches that.</p>
+  <script>
+  (function () {
+    var box = document.getElementById('filters');
+    var list = document.getElementById('list');
+    var none = document.getElementById('none');
+    if (!box || !list) return;
+    box.hidden = false;              // only shown when scripting works
+    var items = [].slice.call(list.children);
+    var show = '', text = '', sort = 'released';
+
+    function apply() {
+      var key = sort === 'done' ? 'done' : 'released';
+      var other = key === 'done' ? 'released' : 'done';
+      items.sort(function (a, b) {
+        var x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (x !== y) return x < y ? 1 : -1;
+        x = a.dataset[other] || ''; y = b.dataset[other] || '';
+        return x === y ? 0 : (x < y ? 1 : -1);
+      });
+      items.forEach(function (el) { list.appendChild(el); });
+      list.classList.toggle('by-done', key === 'done');
+      var seen = 0;
+      items.forEach(function (el) {
+        var ok = (!show || el.dataset.show === show) &&
+                 (!text || (el.dataset.title || '').indexOf(text) !== -1);
+        el.hidden = !ok;
+        if (ok) seen++;
+      });
+      none.hidden = seen > 0;
+    }
+    box.querySelector('[data-role="show"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      show = b.dataset.show;
+      box.querySelectorAll('[data-role="show"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    box.querySelector('[data-role="sort"]').addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      sort = b.dataset.sort;
+      box.querySelectorAll('[data-role="sort"] .chip').forEach(function (c) {
+        c.classList.toggle('on', c === b);
+      });
+      apply();
+    });
+    document.getElementById('q').addEventListener('input', function (ev) {
+      text = ev.target.value.trim().toLowerCase();
+      apply();
+    });
+  })();
+  </script>
+
   <nav class="more">
 <a href="/space-digest/issues/2026-12-31/">Older</a>    <a href="/space-digest/archive/">All issues</a>
   </nav>

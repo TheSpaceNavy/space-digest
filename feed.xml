@@ -5,8 +5,15 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:46:10 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20270101-370-rob-luna-will-ai-take-your-job-in-the-next-2-years/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20270101-370-rob-luna-will-ai-take-your-job-in-the-next-2-years/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:45:46 +0000</pubDate>
+      <description>AI may cure cancer soon while making millions of workers economically irrelevant.</description>
+    </item>
     <item>
       <title>REPLAY: Making Culture, Making Influence: Dapper Dan [2019]</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261231-replay-making-culture-making-influence-dapper-dan-2019/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261216-the-big-ideas-shaping-2027/</guid>
       <pubDate>Wed, 16 Dec 2026 18:55:48 +0000</pubDate>
       <description>AI’s next leap may come when it leaves the screen and starts building, experimenting, healing, and defending in the real world.</description>
-    </item>
-    <item>
-      <title>#2597 - Timothy Alberino</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261216-2597-timothy-alberino/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261216-2597-timothy-alberino/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:57:04 +0000</pubDate>
-      <description>The episode argues that UFO stories may point to secret human operations, nonhuman beings, and a coming religious crisis.</description>
     </item>
   </channel>
 </rss>
