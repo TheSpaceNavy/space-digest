@@ -4,8 +4,22 @@
   <title>Space Digest — Just The Funny Bits</title>
   <link>https://thespacenavy.github.io/space-digest/funny/</link>
   <description>Only the jokes from the shows on the list, with a link to each one.</description>
-  <lastBuildDate>Sat, 02 Jan 2027 01:00:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 04:56:41 +0000</lastBuildDate>
   <atom:link href="https://thespacenavy.github.io/space-digest/funny/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>The Michael Knowles Show: Artemis III | Michael Knowles FULL Interview with Commander Randy Bresnik</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2027-01-02/</link>
+    <guid isPermaLink="false">funny:the-michael-knowles-show/20270101-artemis-iii-michael-knowles-full-interview-with-commander</guid>
+    <pubDate>Sat, 02 Jan 2027 04:56:13 +0000</pubDate>
+    <description>4 funny bits: “some of you crazy people, accused me of being on a green screen because you don&#39;t think we went to the moon, and you don&#39;t think that we even have a space program. And you made me take off my cables and walk all the way back out and do jumping jacks to prove that I was really at Cape Canaveral. Michael, go touch the grass. It looks like a green screen. Okay. You know what? Fine.”</description>
+  </item>
+  <item>
+    <title>The Joe Rogan Experience: #2604 - Joey Diaz</title>
+    <link>https://thespacenavy.github.io/space-digest/funny/2027-01-02/</link>
+    <guid isPermaLink="false">funny:the-joe-rogan-experience/20270101-2604-joey-diaz</guid>
+    <pubDate>Sat, 02 Jan 2027 04:55:48 +0000</pubDate>
+    <description>10 funny bits: “It&#39;s faster than a 911 when it&#39;s towing a 911.”</description>
+  </item>
   <item>
     <title>The Ben Shapiro Show: The Biggest Winners, Losers and Idiots of 2026</title>
     <link>https://thespacenavy.github.io/space-digest/funny/2027-01-01/</link>
@@ -341,20 +355,6 @@
     <guid isPermaLink="false">funny:the-michael-knowles-show/20261216-ep-2124-transgender-aslan-revealed-in-netflixs-new-narnia</guid>
     <pubDate>Wed, 16 Dec 2026 19:00:45 +0000</pubDate>
     <description>1 funny bit: “where do you take someone who has been injured in a peekaboo accident? The ICU. Excellent. Excellent pun. I like that. It&#39;s one of my favorite ones we&#39;ve read in weeks.”</description>
-  </item>
-  <item>
-    <title>The Matt Walsh Show: Ep. 1891 - Nutcase Prosecutors Lynch ICE Agent In Minnesota</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-17/</link>
-    <guid isPermaLink="false">funny:the-matt-walsh-show/20261216-ep-1891-nutcase-prosecutors-lynch-ice-agent-in-minnesota</guid>
-    <pubDate>Thu, 17 Dec 2026 07:20:46 +0000</pubDate>
-    <description>2 funny bits: “We can, you know, send a message across the planet in less than a second, but as a trade ask a traditional bank for business funding in December, and you might hear back sometime around what, Easter.”</description>
-  </item>
-  <item>
-    <title>The Joe Rogan Experience: #2597 - Timothy Alberino</title>
-    <link>https://thespacenavy.github.io/space-digest/funny/2026-12-16/</link>
-    <guid isPermaLink="false">funny:the-joe-rogan-experience/20261216-2597-timothy-alberino</guid>
-    <pubDate>Wed, 16 Dec 2026 18:59:30 +0000</pubDate>
-    <description>10 funny bits: “I thought I saw a wolf for like a half a second and it was a squirrel. &gt;&gt; Well, why did I why did I think it was a wolf? &gt;&gt; Really big squirrel.”</description>
   </item>
 </channel>
 </rss>

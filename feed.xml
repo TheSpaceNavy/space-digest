@@ -5,14 +5,28 @@
     <link>https://thespacenavy.github.io/space-digest/</link>
     <description>The podcasts worth your week, in a minute each.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:56:39 +0000</lastBuildDate>
     <atom:link href="https://thespacenavy.github.io/space-digest/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20270101-replay-why-we-should-be-optimistic-about-the-future-jan-2020/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20270101-replay-why-we-should-be-optimistic-about-the-future-jan-2020/</guid>
+      <pubDate>Sat, 02 Jan 2027 04:52:03 +0000</pubDate>
+      <description>The future looks less like science fiction than a long-running technology boom that is still gathering speed.</description>
+    </item>
     <item>
       <title>#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?</title>
       <link>https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20270101-370-rob-luna-will-ai-take-your-job-in-the-next-2-years/</link>
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-shawn-ryan-show/20270101-370-rob-luna-will-ai-take-your-job-in-the-next-2-years/</guid>
       <pubDate>Fri, 01 Jan 2027 16:45:46 +0000</pubDate>
       <description>AI may cure cancer soon while making millions of workers economically irrelevant.</description>
+    </item>
+    <item>
+      <title>#2604 - Joey Diaz</title>
+      <link>https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20270101-2604-joey-diaz/</link>
+      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20270101-2604-joey-diaz/</guid>
+      <pubDate>Sat, 02 Jan 2027 04:53:15 +0000</pubDate>
+      <description>Drug use, boxing, bad bets, and failed jokes all become part of a comic’s strange path to finding his voice.</description>
     </item>
     <item>
       <title>REPLAY: Making Culture, Making Influence: Dapper Dan [2019]</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-joe-rogan-experience/20261217-2598-dave-smith/</guid>
       <pubDate>Thu, 17 Dec 2026 19:30:57 +0000</pubDate>
       <description>The conversation argues that censorship, bad wars, and government spending often make the problems they claim to solve worse.</description>
-    </item>
-    <item>
-      <title>The Two Great Fears Driving the AI Debate</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261216-the-two-great-fears-driving-the-ai-debate/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-ai-daily-brief-artificial/20261216-the-two-great-fears-driving-the-ai-debate/</guid>
-      <pubDate>Thu, 17 Dec 2026 07:18:52 +0000</pubDate>
-      <description>The AI debate is shifting from fear of rogue machines to fear of who controls them.</description>
-    </item>
-    <item>
-      <title>The Big Ideas Shaping 2027</title>
-      <link>https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261216-the-big-ideas-shaping-2027/</link>
-      <guid isPermaLink="true">https://thespacenavy.github.io/space-digest/episodes/the-a16z-show/20261216-the-big-ideas-shaping-2027/</guid>
-      <pubDate>Wed, 16 Dec 2026 18:55:48 +0000</pubDate>
-      <description>AI’s next leap may come when it leaves the screen and starts building, experimenting, healing, and defending in the real world.</description>
     </item>
   </channel>
 </rss>
